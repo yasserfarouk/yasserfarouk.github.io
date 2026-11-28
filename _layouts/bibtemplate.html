@@ -1,27 +1,13 @@
 ---
 ---
-
-
-<style>
-.btn{
-    margin-bottom:5px;
-    padding-top:0px;
-    padding-bottom:0px;
-    padding-left:15px;
-    padding-right:15px;
-    height:20px:
-}
-pre{
-    white-space: pre-wrap;  
-    white-space: -moz-pre-wrap; 
-    white-space: -pre-wrap; 
-    white-space: -o-pre-wrap; 
-    word-wrap: break-word; 
-    width:100%; overflow-x:auto;
-}
-</style>
-
-
+{% comment %}
+  One bibliography entry. Layout:
+    [thumbnail]  citation
+                 [PDF] [Link] [Code] [DOI] [Abstract] [Summary] [BibTeX]  · focus tag · patent status/filings
+                 (panels: summary / abstract / bibtex, hidden until toggled)
+  Panels are toggled by the delegated handler in _includes/footer.html.
+  Patent summaries come from _data/patents.yml and are shown ONLY for published filings.
+{% endcomment %}
 {% assign foci = entry.focus | split: "," %}
 {% assign first_focus = "" %}
 {% for f in foci %}
@@ -30,23 +16,11 @@ pre{
     {% if first_focus == "" %}{% assign first_focus = fc %}{% endif %}
   {% endif %}
 {% endfor %}
-<div class="pubentry{% if first_focus != '' %} focus-{{ first_focus }}{% endif %}">
-{% for f in foci %}
-  {% assign fc = f | strip %}
-  {% assign flabel = "" %}
-  {% if fc == 'negotiation' %}{% assign flabel = "Automated Negotiation" %}
-  {% elsif fc == 'multiagent' %}{% assign flabel = "Multiagent Systems" %}
-  {% elsif fc == 'robotics' %}{% assign flabel = "Robotics & HRI" %}
-  {% elsif fc == 'timeseries' %}{% assign flabel = "ML & Time-Series" %}
-  {% elsif fc == 'digitaltwin' %}{% assign flabel = "Digital Twins" %}
-  {% elsif fc == 'dataspace' %}{% assign flabel = "Data Spaces" %}
-  {% endif %}
-  {% if flabel != '' %}<span class="focus-tag focus-{{ fc }}">{{ flabel }}</span>{% endif %}
-{% endfor %}
 {% assign pfig = site.data.pubfigs[entry.key] %}
-{% assign pat = site.data.patents[entry.key] %}
-{% if pfig and entry.type != 'patent' %}
-<figure class="pubfig"><img src="{{ site.url }}{{ site.baseurl }}/images/pubs/{{ pfig.file }}" alt="{{ pfig.caption | escape }}" title="{{ pfig.caption | escape }}" loading="lazy" decoding="async"></figure>
+{% assign pat = nil %}
+{% if entry.type == 'patent' %}
+  {% assign pdata = site.data.patents[entry.key] %}
+  {% if pdata and pdata.public == 'published' %}{% assign pat = pdata %}{% endif %}
 {% endif %}
 {% assign ref = reference %}
 {% if entry.type == 'patent' and entry.url %}{% assign ref = ref | remove: entry.url %}{% endif %}
@@ -55,126 +29,66 @@ pre{
   {% if entry.note contains "(" %}{% assign pshare = entry.note | split: "(" | last | prepend: " (" %}{% endif %}
   {% assign ref = ref | replace: entry.note, pshare %}
 {% endif %}
-<div class="text-justify">{{ ref }}</div>
-{% if pat %}
-<details class="patent-explain">
-  <summary>{% if pat.details and pat.details != '' %}Summary, diagram &amp; how it works{% else %}Summary &amp; diagram{% endif %}</summary>
-  {% if pat.short %}<p class="patent-short">{{ pat.short }}</p>{% endif %}
-  {% if pat.figure %}<figure class="patent-fig"><img src="{{ site.url }}{{ site.baseurl }}/images/patents/{{ pat.figure }}" alt="{{ pat.alt | escape }}" loading="lazy" decoding="async"></figure>{% endif %}
-  {% if pat.details and pat.details != '' %}<div class="patent-details">{{ pat.details }}</div>{% endif %}
-</details>
+<div class="pubentry{% if first_focus != '' %} focus-{{ first_focus }}{% endif %}{% if pfig and entry.type != 'patent' %} has-fig{% endif %}">
+{% if pfig and entry.type != 'patent' %}
+  <figure class="pubfig"><img src="{{ site.url }}{{ site.baseurl }}/images/pubs/{{ pfig.file }}" alt="{{ pfig.caption | escape }}" title="{{ pfig.caption | escape }}" loading="lazy" decoding="async"></figure>
 {% endif %}
-
-{% if entry.type == 'patent' and entry.filings %}
-<div class="patent-meta">
-  {% if entry.patentstatus %}<span class="patent-status st-{{ entry.patentstatus }}">{{ entry.patentstatus }}</span>{% endif %}
-  {% assign filings = entry.filings | split: ";" %}
-  {% for fl in filings %}
-    {% assign f = fl | strip | split: "|" %}
-    {% assign fst = f[2] | strip %}
-    {% if fst == 'abandoned' or fst == 'expired' %}{% unless site.show_abandoned_patents %}{% continue %}{% endunless %}{% endif %}
-    {% assign furl = f[3] | strip %}{% assign foff = f[0] | strip %}{% assign fnum = f[1] | strip %}{% if fnum contains foff %}{% assign flabel = fnum %}{% else %}{% assign flabel = foff | append: ' ' | append: fnum %}{% endif %}
-    {% if furl != '' and furl != 'unpublished' %}<a class="filing st-{{ fst }}" href="{{ furl }}" target="_blank" rel="noopener">{{ flabel }}<span class="fs">{{ fst }}</span></a>
-    {% else %}<span class="filing st-{{ fst }}">{{ flabel }}<span class="fs">{{ fst }}{% if furl == 'unpublished' %}, unpublished{% endif %}</span></span>{% endif %}
-  {% endfor %}
-</div>
-{% endif %}
-
-<!-- You can use the below to make your name bold -->
-<!-- {{reference | replace_first: 'Bryngelson, S. H.', '<b>Bryngelson, S. H.</b>' | replace_first: 'Bryngelson, S.', '<b>Bryngelson, S.</b>' }}</div> -->
-
-{% assign bibtest = false %}
-{% if entry.file %}
-{% assign bibfile = "/papers/" | append: entry.file %}
-{% for file in site.static_files %}
-  {% if file.path contains bibfile %}
-   {% assign bibtest = true %}
-  {% endif %}
-{% endfor %}
-{% endif %}
-
-{% if entry.file %}
-<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank"><button class="btn btn-info btm-sm"><i class="fa fa-file-pdf-o"></i> {% if entry.filelabel %}{{ entry.filelabel }}{% else %}PDF{% endif %}</button></a>
-{% endif %}
-
-{% if entry.url and entry.type != 'patent' %}
-{% if entry.url contains '.pdf' %}
-<a href="{{ entry.url }}" target="_blank"><button class="btn btn-info btm-sm"><i class="fa fa-file-pdf-o"></i> PDF</button></a>
-{% else %}
-<a href="{{ entry.url }}" target="_blank"><button class="btn btn-primary btm-sm"><i class="fa fa-external-link"></i> Link</button></a>
-{% endif %}
-{% endif %}
-
-{% if entry.git %}
-<a href="{{ entry.git }}" target="_blank"><button class="btn btn-dark btm-sm"><i class="fa fa-github"></i> Code</button></a>
-{% endif %}
-
-{% if entry.doi %}
-{% if entry.type == 'unpublished' %}
-<a href="{{ entry.doi | prepend: 'https://arxiv.org/abs/' }}" target="_blank"><button class="btn btn-primary btm-sm"><i class="ai ai-arxiv-square"></i></button></a>
-{% else %}
-<a href="{{ entry.doi | prepend: 'http://doi.org/' }}" target="_blank"><button class="btn btn-primary btm-sm"><i class="ai ai-doi-square"></i></button></a>
-{% endif %}
-{% endif %}
-
-{% if entry.isbn %}
-<a href="{{ entry.url2 }}"><button class="btn btn-info btm-sm"><i class="fa fa-book"></i> {{ entry.isbn }}</button></a>
-{% else %}
-{% if entry.url2 %}
-<a href="{{ entry.url2 }}"><button class="btn btn-primary btm-sm"><i class="fa fa-home"></i></button></a>
-{% endif %}
-{% endif %}
-
-{% if entry.award %}
-{% if entry.awardfile %}
-<a href="{{ site.url }}{{ site.baseurl }}/awards/{{ entry.awardfile }}"><button class="btn btn-success btm-sm"><i class="fa fa-trophy"></i> {{ entry.award }}</button></a>
-{% elsif entry.awardlink %}
-<a href="{{ entry.awardlink }}" target="_blank" rel="noopener"><button class="btn btn-success btm-sm"><i class="fa fa-trophy"></i> {{ entry.award }}</button></a>
-{% else %}
-<span class="btn btn-success btm-sm award-badge"><i class="fa fa-trophy"></i> {{ entry.award }}</span>
-{% endif %}
-{% endif %}
-
-{% if entry.type == 'booklet' or entry.type == 'unpublished' or entry.type == 'article' or  entry.type == 'thesis' or entry.type == 'patent' or entry.type == 'book' or entry.type == 'inproceedings' or entry.type == 'incollection' or entry.type == 'report' %}
-<button class="btn btn-danger btm-sm"  onclick="toggleBibtex{{entry.key}}()"><i class="fa fa-book"></i> BibTeX</button>
-{% endif %}
-
-{% if entry.abstract %}
-<button class="btn btn-warning btm-sm"  onclick="toggleAbstract{{entry.key}}()"><i class="fa fa-file-text-o"></i> Abstract</button>
-{% endif %}
-
-{% if entry.abstract %}
-<div id="a{{entry.key}}" style="display: none; background-color:black; border-radius:5px; padding:10px; margin-bottom:20px;">
-<pre>{{ entry.bibtex | remove: "entry.abstract" }}</pre>
-</div>
-{% else %}
-<div id="a{{entry.key}}" style="display: none; background-color:black; border-radius:5px; padding:10px; margin-bottom:20px;">
-<pre>{{ entry.bibtex }}</pre>
-</div>
-{% endif %}
-
-<div id="b{{entry.key}}" style="display: none; background-color:black; border-radius:5px; padding:10px; margin-bottom:20px;">
-<pre>{{entry.abstract}}</pre>
-</div>
-
-<script>
-function toggleBibtex{{entry.key}}(parameter) {
-    var x= document.getElementById('a{{entry.key}}');
-		document.getElementById("b{{entry.key}}").innerHTML = document.getElementById("b{{entry.key}}").innerHTML.replace(/[\n|\t]/g, " ").replace(/ +/g, " ");
-    if (x.style.display === 'none') {
-        x.style.display = 'block';
-    } else {
-        x.style.display = 'none';
-    }
-}
-function toggleAbstract{{entry.key}}(parameter) {
-    var x= document.getElementById('b{{entry.key}}');
-		document.getElementById("b{{entry.key}}").innerHTML = document.getElementById("b{{entry.key}}").innerHTML.replace(/[\n|\t]/g, " ").replace(/ +/g, " ");
-    if (x.style.display === 'none') {
-        x.style.display = 'block';
-    } else {
-        x.style.display = 'none';
-    }
-}
-</script>
+  <div class="pubbody">
+    <div class="pubref">{{ ref }}</div>
+    <div class="pubactions">
+      {% if entry.file %}<a class="pa pa-strong" href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> {% if entry.filelabel %}{{ entry.filelabel }}{% else %}PDF{% endif %}</a>{% endif %}
+      {% if entry.url and entry.type != 'patent' %}
+        {% if entry.url contains '.pdf' %}<a class="pa pa-strong" href="{{ entry.url }}" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+        {% else %}<a class="pa" href="{{ entry.url }}" target="_blank" rel="noopener"><i class="fa fa-external-link" aria-hidden="true"></i> Link</a>{% endif %}
+      {% endif %}
+      {% if entry.git %}<a class="pa" href="{{ entry.git }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+      {% if entry.doi %}
+        {% if entry.type == 'unpublished' %}<a class="pa" href="{{ entry.doi | prepend: 'https://arxiv.org/abs/' }}" target="_blank" rel="noopener">arXiv</a>
+        {% else %}<a class="pa" href="{{ entry.doi | prepend: 'https://doi.org/' }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+      {% endif %}
+      {% if entry.isbn %}<a class="pa" href="{{ entry.url2 }}"><i class="fa fa-book" aria-hidden="true"></i> {{ entry.isbn }}</a>
+      {% elsif entry.url2 %}<a class="pa" href="{{ entry.url2 }}"><i class="fa fa-home" aria-hidden="true"></i> Page</a>{% endif %}
+      {% if entry.abstract %}<button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>{% endif %}
+      {% if pat %}<button type="button" class="pa" data-panel-toggle="sum" aria-expanded="false">Summary</button>{% endif %}
+      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
+      {% if entry.award %}
+        {% if entry.awardfile %}<a class="pa pa-award" href="{{ site.url }}{{ site.baseurl }}/awards/{{ entry.awardfile }}"><i class="fa fa-trophy" aria-hidden="true"></i> {{ entry.award }}</a>
+        {% elsif entry.awardlink %}<a class="pa pa-award" href="{{ entry.awardlink }}" target="_blank" rel="noopener"><i class="fa fa-trophy" aria-hidden="true"></i> {{ entry.award }}</a>
+        {% else %}<span class="pa pa-award"><i class="fa fa-trophy" aria-hidden="true"></i> {{ entry.award }}</span>{% endif %}
+      {% endif %}
+      {% if entry.type == 'patent' and entry.filings %}
+        {% if entry.patentstatus %}<span class="patent-status st-{{ entry.patentstatus }}">{{ entry.patentstatus }}</span>{% endif %}
+        {% assign filings = entry.filings | split: ";" %}
+        {% for fl in filings %}
+          {% assign f = fl | strip | split: "|" %}
+          {% assign fst = f[2] | strip %}
+          {% if fst == 'abandoned' or fst == 'expired' %}{% unless site.show_abandoned_patents %}{% continue %}{% endunless %}{% endif %}
+          {% assign furl = f[3] | strip %}{% assign foff = f[0] | strip %}{% assign fnum = f[1] | strip %}{% if fnum contains foff %}{% assign flabel = fnum %}{% else %}{% assign flabel = foff | append: ' ' | append: fnum %}{% endif %}
+          {% if furl != '' and furl != 'unpublished' %}<a class="filing st-{{ fst }}" href="{{ furl }}" target="_blank" rel="noopener">{{ flabel }}<span class="fs">{{ fst }}</span></a>
+          {% else %}<span class="filing st-{{ fst }}">{{ flabel }}<span class="fs">{{ fst }}</span></span>{% endif %}
+        {% endfor %}
+      {% endif %}
+      {% for f in foci %}
+        {% assign fc = f | strip %}
+        {% assign flabel = "" %}
+        {% if fc == 'negotiation' %}{% assign flabel = "Automated Negotiation" %}
+        {% elsif fc == 'multiagent' %}{% assign flabel = "Multiagent Systems" %}
+        {% elsif fc == 'robotics' %}{% assign flabel = "Robotics & HRI" %}
+        {% elsif fc == 'timeseries' %}{% assign flabel = "ML & Time-Series" %}
+        {% elsif fc == 'digitaltwin' %}{% assign flabel = "Digital Twins" %}
+        {% elsif fc == 'dataspace' %}{% assign flabel = "Data Spaces" %}
+        {% endif %}
+        {% if flabel != '' %}<span class="focus-tag focus-{{ fc }}">{{ flabel }}</span>{% endif %}
+      {% endfor %}
+    </div>
+    {% if pat %}
+    <div class="pubpanel pubpanel-sum" data-panel="sum" hidden>
+      {% if pat.short %}<p class="patent-short">{{ pat.short }}</p>{% endif %}
+      {% if pat.figure %}<figure class="patent-fig"><img src="{{ site.url }}{{ site.baseurl }}/images/patents/{{ pat.figure }}" alt="{{ pat.alt | escape }}" loading="lazy" decoding="async"></figure>{% endif %}
+      {% if pat.details and pat.details != '' %}<div class="patent-details">{{ pat.details }}</div>{% endif %}
+    </div>
+    {% endif %}
+    {% if entry.abstract %}<div class="pubpanel" data-panel="abs" hidden><p>{{ entry.abstract | normalize_whitespace }}</p></div>{% endif %}
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden><pre>{{ entry.bibtex }}</pre></div>
+  </div>
 </div><!-- /.pubentry -->

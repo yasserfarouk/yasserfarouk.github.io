@@ -155,6 +155,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="copy">&copy; 2026 Yasser Mohammad</p>
   </div>
 </section>
+<script>
+/* Toggle abstract / summary / BibTeX panels of a bibliography entry (see _layouts/bibtemplate.html). */
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-panel-toggle]');
+  if (!btn) return;
+  var entry = btn.closest('.pubentry');
+  var which = btn.getAttribute('data-panel-toggle');
+  entry.querySelectorAll('[data-panel-toggle]').forEach(function (b) {
+    var panel = entry.querySelector('[data-panel="' + b.getAttribute('data-panel-toggle') + '"]');
+    var open = (b === btn) && panel.hidden;
+    panel.hidden = !open;
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 
 
   </body>
