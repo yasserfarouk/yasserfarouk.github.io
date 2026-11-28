@@ -34,7 +34,7 @@ This is a partial publication list. Please find the complete list in my [cv](htt
 
 <div class="jumbotron compact-patents">
 ### Patents
-<p class="compact-note">Short descriptions, diagrams and details are on the <a href="{{ site.url }}{{ site.baseurl }}/patents/">Patents page</a>.</p>
+<p class="compact-note">Summaries and diagrams are on the <a href="{{ site.url }}{{ site.baseurl }}/patents/">Patents page</a>.</p>
 {% bibliography --query @patent %}
 </div>
 
