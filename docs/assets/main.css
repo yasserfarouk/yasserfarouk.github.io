@@ -1,3 +1,4 @@
+@charset "UTF-8";
 :root {
   --paper: #F4F6F7;
   --paper-2: #ECF0F0;
@@ -1123,3 +1124,83 @@ a.filing:hover {
 
 .patents-abandoned h3 {
   color: #8a8f9c; }
+
+/* ---- Publication thumbnails & patent explanations --------------------------- */
+.pubentry::after {
+  content: "";
+  display: table;
+  clear: both; }
+
+.pubfig {
+  float: left;
+  width: 168px;
+  margin: 2px 18px 8px 0; }
+
+.pubfig img, .patent-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px; }
+
+.pubfig img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 4px; }
+
+@media (max-width: 600px) {
+  .pubfig {
+    float: none;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 0 10px; } }
+.repcards .pubfig {
+  float: none;
+  width: 100%;
+  margin: 0 0 12px; }
+
+.repcards .pubfig img {
+  aspect-ratio: 16 / 9; }
+
+.patent-explain {
+  margin: 4px 0 10px; }
+
+.patent-fig {
+  margin: 8px 0 10px;
+  max-width: 640px; }
+
+.patent-short {
+  margin: 8px 0 6px;
+  font-weight: 500; }
+
+.patent-details p, .patent-details ul, .patent-details ol {
+  font-size: .95rem; }
+
+.patent-explain > summary {
+  cursor: pointer;
+  display: inline-block;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--teal);
+  padding: 2px 12px;
+  border: 1px solid color-mix(in srgb, var(--teal) 35%, #fff);
+  border-radius: 999px;
+  background: #fff;
+  list-style: none; }
+
+.patent-explain > summary::-webkit-details-marker {
+  display: none; }
+
+.patent-explain > summary::before {
+  content: "▸ "; }
+
+.patent-explain[open] > summary::before {
+  content: "▾ "; }
+
+.compact-patents .patent-explain {
+  display: none; }
+
+.compact-note {
+  font-size: .9rem;
+  color: var(--ink-2); }

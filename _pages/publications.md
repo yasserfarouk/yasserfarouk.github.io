@@ -32,8 +32,9 @@ This is a partial publication list. Please find the complete list in my [cv](htt
 {% bibliography --query @book %}
 </div>
 
-<div class="jumbotron">
+<div class="jumbotron compact-patents">
 ### Patents
+<p class="compact-note">Short descriptions, diagrams and details are on the <a href="{{ site.url }}{{ site.baseurl }}/patents/">Patents page</a>.</p>
 {% bibliography --query @patent %}
 </div>
 

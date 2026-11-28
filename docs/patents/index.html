@@ -159,7 +159,28 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
-<div class="text-justify"><span id="sengupta2024adaptationpatent">Sengupta, A., Mohammad, Y. F. O., &amp; Nakadai, S. (2024). <i>Automated Negotiation Agent Adaptation</i>. Automated negotiation agent adaptation is performed by detecting change in a utility function. (20%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="sengupta2024adaptationpatent">Sengupta, A., Mohammad, Y. F. O., &amp; Nakadai, S. (2024). <i>Automated Negotiation Agent Adaptation</i>.  (20%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Keeps an automated negotiation agent effective when preferences change: it detects a change in a utility function, collects training samples by negotiating with a baseline strategy, and trains a new strategy model from those samples.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/adaptation.svg" alt="Three-step cycle: detect a change in a utility function from negotiation traces, generate training samples by negotiating with a baseline strategy model, and train a new strategy model that replaces the old one." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>An automated negotiation agent (the supporting agent) acts on a trained negotiation strategy model. This patent describes how the agent adapts when a utility function changes, either the opposing agent's or the agent's own.</p>
+<ol>
+  <li><strong>Detect change.</strong> While the agent negotiates with its current (first) strategy model, the system detects a change in a utility function. For the opponent's utility function, it compares the opponent offers in a recent negotiation trace with those in an earlier trace. It can estimate how large the change is and adapt only when the change exceeds a threshold. Detection can run periodically.</li>
+  <li><strong>Collect samples.</strong> The agent switches to a baseline negotiation strategy model and negotiates with the opposing agent, generating training samples.</li>
+  <li><strong>Retrain.</strong> An initialized negotiation strategy model is trained on these samples, producing a second strategy model. The trained model is sent to the supporting agent, which is instructed to use it in automated negotiation.</li>
+</ol>
+<p>When retraining is triggered by an updated utility function of the agent itself, some embodiments reuse the weights of the bidirectional LSTM layer from the current model. According to the description, this reduces the number of trainable parameters and the time and data needed for training.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -278,11 +299,36 @@ pre{
 
 
 
-<div class="pubentry">
+<div class="pubentry focus-negotiation">
+
+  
+  
+  
+  <span class="focus-tag focus-negotiation">Automated Negotiation</span>
+
+
+
+
+
+
 
 <div class="text-justify"><span id="mohammad2023policypatent">Mohammad, Y. F. O. (2023). <i>Policy Generation Apparatus, Control Method, and Non-Transitory
-	         Computer-Readable Storage Medium</i>. A method for concurrent negotiation proven to be optimal against
-	        opponents with static acceptance models. (100%). </span></div>
+	         Computer-Readable Storage Medium</i>.  (100%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Plans offer sequences for several negotiations that run in parallel with different partners, using an acceptance model for each partner, so that a global utility, which measures the quality of all the negotiations together, is as large as possible.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/policy.svg" alt="Diagram: a policy generation apparatus uses one acceptance model per partner to produce an offer sequence for each of several parallel negotiators, iteratively improving each sequence to maximize a shared global utility." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>A main party may negotiate with several partner parties at once through multiple negotiators. This invention provides a policy generation apparatus that plans these concurrent negotiations so that the quality of the whole set of negotiations is taken into account.</p>
+<p>For each of its negotiators, the main party obtains an acceptance model of the partner it faces. The models are prepared in advance from what the main party knows about each partner and are used to compute how likely each combination of outcomes is. The apparatus generates an offer policy, which is an offer sequence for each negotiator, so that the expected <em>global utility</em> is maximized. The global utility is a measure of the quality of all the concurrent negotiations taken together.</p>
+<ul>
+  <li>The policy is initialized and then improved one negotiator at a time: the apparatus computes the marginal distribution of the probability-weighted global utility for that negotiator, then replaces its offer sequence with the one that maximizes the expected global utility.</li>
+  <li>This modification is repeated until the policy no longer changes.</li>
+</ul>
+<p>The description notes that the procedure is guaranteed to be correct for static acceptance models (partners whose acceptance does not change over time) and serves as a heuristic for general acceptance models. According to the publication, this makes it possible to negotiate with multiple parties in parallel while taking the quality of the whole set of negotiations into account.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -338,6 +384,7 @@ pre{
 <div id="amohammad2023policypatent" style="display: none; background-color:black; border-radius:5px; padding:10px; margin-bottom:20px;">
 <pre>@patent{mohammad2023policypatent,
   keywords = {patent},
+  focus = {negotiation},
   author = {Mohammad, Yasser F. O.},
   title = {Policy Generation Apparatus, Control Method, and Non-Transitory
   	         Computer-Readable Storage Medium},
@@ -411,7 +458,29 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
-<div class="text-justify"><span id="sengupta2022adaptivepatent">Sengupta, A., &amp; Mohammad, Y. F. O. (2022). <i>Adaptive Autonomous Negotiation Method and System of Using</i>. A new automated negotiation method that can generalize along negotiation domains and opponents. (20%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="sengupta2022adaptivepatent">Sengupta, A., &amp; Mohammad, Y. F. O. (2022). <i>Adaptive Autonomous Negotiation Method and System of Using</i>.  (20%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">An autonomous negotiator that classifies the opponent from its offers against a set of known negotiators, picks the strategy trained (by deep reinforcement learning) for that negotiator, and derives its response by an inverse mapping of the strategy.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/adaptive.svg" alt="Pipeline diagram: an incoming offer goes to an opponent classifier that matches it to a known negotiator, which selects a DRL-trained strategy from a library; an inverse mapping turns the strategy into the response action." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Different opponents call for different negotiation strategies. This publication describes an adaptive autonomous negotiation method that keeps a set of known negotiators and a set of strategies in memory and switches between them while a negotiation is running.</p>
+<p>When an offer arrives, the method:</p>
+<ul>
+  <li>classifies the opponent with respect to the stored negotiators, based on the received offer;</li>
+  <li>selects the strategy linked to the identified negotiator, keeping the current strategy if the identified negotiator has not changed;</li>
+  <li>selects the response action by an inverse mapping of the selected strategy and transmits it.</li>
+</ul>
+<p>Each strategy can be trained with a deep reinforcement learning (DRL) algorithm against its corresponding negotiator. In a variant, several negotiators are identified at once, each strategy receives a weight, and the action is a weighted sum of the inverse mappings of the selected strategies. The method also records negotiation results: when the number of rejections reaches a threshold, it recommends adding a new strategy or a new negotiator, and a new negotiator can be received and a new strategy trained for it. According to the publication, all operations can run automatically without input from the user, and the optional monitoring steps help improve the system's results.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -532,8 +601,30 @@ pre{
 
 <div class="pubentry">
 
-<div class="text-justify"><span id="mohammad2021learningdatapatent">Mohammad, Y. F. O., &amp; Hoashi, K. (2021). <i>Learning Data Generator, Judgment Device and Program</i>. A method for training multiple pipelines of convolutional neural
-	        networks to achieve high accuracy in activity recognition. (90%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="mohammad2021learningdatapatent">Mohammad, Y. F. O., &amp; Hoashi, K. (2021). <i>Learning Data Generator, Judgment Device and Program</i>.  (90%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Generates extra training data for neural-network activity recognition from sensor time series by changing values and time intervals, adding distortion and adding noise, and describes a recognizer that combines CNN pipelines of different depths.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/learningdata.svg" alt="Diagram: a collected sensor time series passes through four transformations (value change, interval change, distortion, noise; the first three applied at random) to produce augmented training data that trains a recognizer made of deep and shallow CNN pipelines." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Recognizing a person's activity from wearable-sensor signals with a convolutional neural network (CNN) requires a lot of training data. According to the publication, deep CNNs are also less accurate for short, non-periodic movements, such as lifting a cup, and must be fully retrained to use a new sensor.</p>
+<p>The patented generator creates additional training data from collected time-series data, for example accelerometer samples. It has four transformations. For value change, interval change and distortion, whether to apply them to a series can be decided at random:</p>
+<ul>
+  <li><strong>value change:</strong> multiply the whole series by one factor and each value by its own factor, with the factors drawn from distributions;</li>
+  <li><strong>interval change:</strong> change the time interval between samples, both across the whole series and separately for each segment;</li>
+  <li><strong>distortion:</strong> replace selected samples (from the second one on) with the value of the preceding sample;</li>
+  <li><strong>noise:</strong> add noise, for example white noise.</li>
+</ul>
+<p>A judgment device whose neural network is trained on this data is also claimed. In the described embodiment, the device splits the input into windows and converts each window in more than one way, for example raw samples and a discrete Fourier transform. Each converted signal is fed to several pipelines of convolution-and-pooling blocks of different depths, so that both a deeper and a shallower CNN contribute to the decision.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -648,9 +739,29 @@ pre{
 
 <div class="pubentry">
 
-<div class="text-justify"><span id="mohammad2020nnregulatorpatent">Mohammad, Y. F. O., &amp; Hoashi, K. (2020). <i>Neural Network Regulator, Device and Program</i>. A method for compression of neural networks (convolutional or
-	        otherwise) based on novel application of feature selection
-	        techniques. (90%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="mohammad2020nnregulatorpatent">Mohammad, Y. F. O., &amp; Hoashi, K. (2020). <i>Neural Network Regulator, Device and Program</i>.  (90%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Shrinks a neural network so it can run on low-power devices: it scores each neuron's importance and computation cost, picks the subset of neurons with the best combined score, and removes all neurons not needed to compute that subset.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/nnregulator.svg" alt="Diagram: each neuron of an original network is scored for importance and computation cost; the subset of neurons with the best evaluation value is selected; the neurons it depends on are kept and the rest are removed, giving a smaller network for low-power devices." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Accurate neural networks often need very many neurons. The resulting processing load makes them hard to run on devices with little processing power, such as portable devices. This patent describes an adjustment device that converts a first neural network into a smaller second network.</p>
+<ol>
+  <li><strong>Importance:</strong> compute a first value for each neuron that indicates its importance. The value can grow with the importance of the neuron's child neurons.</li>
+  <li><strong>Cost:</strong> compute a second value for each neuron that indicates its computation cost.</li>
+  <li><strong>Subset selection:</strong> for candidate sets of a predetermined number of neurons, compute an evaluation value that rises with the neurons' importance and falls with their cost, and select a set, for example the one with the highest evaluation value.</li>
+  <li><strong>Pruning:</strong> keep the selected neurons and the neurons they need in order to compute their outputs, and delete all other neurons from the network.</li>
+</ol>
+<p>The result is a second neural network adjusted so that it can run on devices with low processing capacity. The publication's background example is recognizing a person's activity from wearable-sensor signals.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -776,10 +887,22 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
+
+
+
+
+
+
 <div class="text-justify"><span id="mohammad2026visualizationpatent">Mohammad, Y. F. O. (2026). <i>Negotiation Visualization Apparatus, and Negotiation Visualization
-	         Method</i>. A method for visualizing automated negotiation processes to enhance
-	        usability and a human-machine interface for negotiation support based
-	        on that visualization. (100%).</span></div>
+	         Method</i>.  (100%).</span></div>
+
+<details class="patent-explain">
+  <summary>Summary &amp; diagram</summary>
+  <p class="patent-short">A method for visualizing automated negotiation processes to make them easier to use, and a human-machine interface for negotiation support based on that visualization.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/visualization.svg" alt="Conceptual sketch: an automated negotiation process shown as a visualization that a person uses through a negotiation-support interface." loading="lazy" decoding="async" /></figure>
+  
+</details>
+
 
 
 <div class="patent-meta">
@@ -902,7 +1025,21 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
-<div class="text-justify"><span id="mohammad2026llmnegotiationpatent">Mohammad, Y. F. O. (2026). <i>A Flexible-yet-Structured Method for LLM to LLM/Human Negotiation</i>. (100%).</span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="mohammad2026llmnegotiationpatent">Mohammad, Y. F. O. (2026). <i>A Flexible-yet-Structured Method for LLM to LLM/Human Negotiation</i>.  (100%).</span></div>
+
+<details class="patent-explain">
+  <summary>Summary &amp; diagram</summary>
+  <p class="patent-short">A flexible-yet-structured method for negotiation between LLMs, or between an LLM and a human.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/llmnegotiation.svg" alt="Conceptual sketch: an LLM negotiating with another LLM or with a human." loading="lazy" decoding="async" /></figure>
+  
+</details>
+
 
 
 <div class="patent-meta">
@@ -1019,8 +1156,30 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
-<div class="text-justify"><span id="mohammad2025taupatent">Mohammad, Y. F. O. (2025). <i>Negotiation Protocol, Method and System for Implementing</i>. A system for adapting automated negotiation strategies for the TAU
-	        protocol. (100%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="mohammad2025taupatent">Mohammad, Y. F. O. (2025). <i>Negotiation Protocol, Method and System for Implementing</i>.  (100%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">A negotiation protocol that forbids a party from repeating an earlier offer until it has issued all of its acceptable offers, and from then on requires it to keep repeating, so more of the outcome space is explored and negotiations can be shorter.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/tau.svg" alt="Flow diagram: a party makes new offers only, with repeats blocked, until all of its acceptable offers have been issued; it then must repeat its offer until the end. If every party is repeating, the negotiation ends without agreement." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>In automated negotiation, AI agents exchange offers, counteroffers and acceptances on behalf of their users. This publication describes a negotiation protocol, and a system and method that enforce it, built around one rule about repeated offers.</p>
+<p>A party may not repeat an offer it has already made during the negotiation unless a predetermined condition is met; the condition can include that the party has already issued all of the offers that are acceptable to it. Once the condition is satisfied, the party is required to keep repeating that offer until the negotiation ends. The system that runs the protocol:</p>
+<ul>
+  <li>checks each received offer for validity, including whether it matches an earlier offer from the same party;</li>
+  <li>responds to a valid offer with an acceptance or a counteroffer;</li>
+  <li>generates a different offer when not every party accepts;</li>
+  <li>ends the negotiation without agreement once all parties are repeating offers.</li>
+</ul>
+<p>According to the publication, banning early repetition makes the parties explore more of the outcome space, which can improve the utility of the outcome for all parties. Once a party starts repeating, the others learn its priorities, which helps reduce uncertainty and can shorten the negotiation.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -1148,7 +1307,21 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
-<div class="text-justify"><span id="ando2025devicepatent">Ando, T., Morinaga, S., &amp; Mohammad, Y. F. O. (2025). <i>Negotiation Device, Negotiation Method, and Storage Medium</i>. Automated negotiation that takes environmental load into account. (20%). </span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="ando2025devicepatent">Ando, T., Morinaga, S., &amp; Mohammad, Y. F. O. (2025). <i>Negotiation Device, Negotiation Method, and Storage Medium</i>.  (20%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary &amp; diagram</summary>
+  <p class="patent-short">Automated negotiation that takes environmental load into account.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/device.svg" alt="Conceptual sketch: automated negotiation that takes environmental load into account." loading="lazy" decoding="async" /></figure>
+  
+</details>
+
 
 
 <div class="patent-meta">
@@ -1278,7 +1451,21 @@ pre{
   
   
 
-<div class="text-justify"><span id="mohammad2025matchingpatent">Yamada, S., Morinaga, S., Higa, R., Mohammad, Y. F. O., &amp; Ito, S. (2025). <i>Matching System, Matching Method, and Program</i>. Information marketplace in which each data asset has several disclosure levels that change with the user’s request and rights, converging on the right level for each deal. (20%).</span></div>
+
+
+
+
+
+
+<div class="text-justify"><span id="mohammad2025matchingpatent">Yamada, S., Morinaga, S., Higa, R., Mohammad, Y. F. O., &amp; Ito, S. (2025). <i>Matching System, Matching Method, and Program</i>.  (20%).</span></div>
+
+<details class="patent-explain">
+  <summary>Summary &amp; diagram</summary>
+  <p class="patent-short">An information marketplace in which each data asset has several disclosure levels that change with the user's request and rights, converging on the right level for each deal.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/matching.svg" alt="Conceptual sketch: a data asset offered at several disclosure levels in an information marketplace, with the level set for each deal." loading="lazy" decoding="async" /></figure>
+  
+</details>
+
 
 
 <div class="patent-meta">
@@ -1400,8 +1587,30 @@ pre{
   
   
 
+
+
+
+
+
+
 <div class="text-justify"><span id="mohammad2024linearufunpatent">Mohammad, Y. F. O. (2024). <i>A Method for Training General Automated Negotiating Agents on
-	         Generalized Linear Utility Functions</i>. (100%). </span></div>
+	         Generalized Linear Utility Functions</i>.  (100%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Makes learned negotiation policies general across negotiation scenarios without discarding information: outcomes are projected into a vector whose components are contributions to utility, the policy works in that space, and its output is mapped back to concrete outcomes.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/linearufun.svg" alt="Diagram: concrete outcomes pass through a projector into a vector of per-component utility contributions; a negotiation policy acts in that space; an inverse projection turns the policy&#39;s projected outcome back into a concrete offer." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Learned negotiating agents face a trade-off. Approaches that work on raw outcomes use all of the information in an offer but are tied to a single negotiation domain or scenario. Approaches that project offers onto a relative utility value are general but lose most of the information about the issues in the opponent's offer. This publication aims to achieve both generality and information use.</p>
+<p>The method obtains outcomes for one or more negotiation policies and uses a <strong>projector</strong> to map them into a multidimensional vector, where each component represents a contribution to utility. Aggregating or combining the components (linearly or non-linearly) gives the utility function. A <strong>generator</strong> then produces outcomes with reference to this vector: the policy generates projected outcomes, which are inverse-projected back into concrete outcomes.</p>
+<ul>
+  <li>To match the dimensionality a trained policy expects, the vector can be expanded, for example by decomposing the issue with the highest weight.</li>
+  <li>It can also be reduced, for example by combining issues with lower weights or by projecting the issues.</li>
+  <li>The projector and the negotiation policies can be trained together.</li>
+</ul>
+<p>According to the publication, the approach is as general as projection onto utility space while using almost all of the information that raw outcomes provide.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -1527,8 +1736,30 @@ pre{
   
   
 
+
+
+
+
+
+
 <div class="text-justify"><span id="mohammad2024dynamiccontextpatent">Mohammad, Y. F. O. (2024). <i>A Method for Generating Dynamic Contexts for Training Automated
-	         Negotiating Agents</i>. (100%). </span></div>
+	         Negotiating Agents</i>.  (100%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Generates training sets for negotiating agents: scenarios and strategies are described by intrinsic and performance features, scenarios are clustered into contexts, strategies are trained per cluster, and new scenarios that all current strategies handle poorly drive further strategies.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/dynamiccontext.svg" alt="Cycle diagram: negotiation scenarios described by intrinsic and performance features are clustered; a strategy is trained per cluster; new scenarios on which all strategies perform poorly are generated, grouped into contexts and used to train new strategies and a context classifier." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Training automated negotiation agents requires a suitable set of negotiation scenarios (contexts) and strategies, and existing methods make such a set hard to prepare. This publication describes methods that generate both.</p>
+<p>Each scenario is described by two kinds of features. <strong>Performance features</strong> measure how a set of strategies does in the scenario, for example the score of each strategy. <strong>Intrinsic features</strong> are observable, scenario-specific properties, for example ones that may affect the opponent's behavior.</p>
+<ul>
+  <li><strong>Scenario generation:</strong> performance features are projected into intrinsic features (for example with a learned projector), and new scenarios are generated from the result of this projection.</li>
+  <li><strong>Strategy generation:</strong> scenarios are clustered by their intrinsic and performance features, and strategies are trained for each cluster. A projector from intrinsic to performance features can be trained, with a check of whether its accuracy reaches a predefined threshold, and strategies can be generated so as to reduce the mismatch between the two feature types.</li>
+  <li><strong>Covering weak spots:</strong> the method generates scenarios on which all current strategies perform poorly and trains new strategies for them. These scenarios are clustered into contexts, and a context classifier is trained to recognize the contexts.</li>
+</ul>
+<p>The description notes that most automated-negotiation research assumes a fixed utility function with no context, which is rarely true in practice.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -1654,8 +1885,31 @@ pre{
   
   
 
+
+
+
+
+
+
 <div class="text-justify"><span id="mohammad2024nnselectionpatent">Mohammad, Y. F. O., &amp; Nakadai, S. (2024). <i>Negotiation Method Including Selection of Neural Network and System
-	         for Implementing</i>. A system for selecting and using a neural architecture for automated negotiation. (50%). </span></div>
+	         for Implementing</i>.  (50%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">Trains neural networks only on traces of past negotiations with a specific counterpart, selects the best architecture through simulated negotiations, uses it to optimize offers to that counterpart, and switches networks mid-negotiation if accuracy is unsatisfactory.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/nnselection.svg" alt="Diagram: past negotiation traces with a target party train several neural architectures of different width and depth; simulated negotiations select the best one; it optimizes offers in the live negotiation, and is swapped for another network if its accuracy is unsatisfactory." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>Knowing what a particular counterpart values helps a negotiation system make offers that are good for its user without damaging the relationship. This publication describes a system that builds that knowledge into neural networks trained for one target negotiating party.</p>
+<ul>
+  <li><strong>Data:</strong> the system receives negotiation traces, which are the offers exchanged in previous negotiations with the target party.</li>
+  <li><strong>Training:</strong> it trains a neural architecture using only those traces. Architectures can be generated from parameters such as width and depth, and several can be trained.</li>
+  <li><strong>Selection:</strong> the best architecture is chosen from the candidates through simulated negotiations among them.</li>
+  <li><strong>Use:</strong> during a live negotiation, the trained network is used to optimize the offer made to the target party.</li>
+  <li><strong>Monitoring:</strong> the system checks during the negotiation whether the network's accuracy is satisfactory. If it is, the same network optimizes the next offer. If not, a different trained network is used, and an architecture that has already proved unsatisfactory is not selected again.</li>
+</ul>
+<p>According to the publication, targeting the networks to one counterpart is likely to improve value for the user in negotiations with that party, and avoiding architectures that have already failed improves the chance of a higher-value result.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">
@@ -1787,10 +2041,29 @@ pre{
   
   <span class="focus-tag focus-negotiation">Automated Negotiation</span>
 
+
+
+
+
+
+
 <div class="text-justify"><span id="mohammad2022elicitationpatent">Mohammad, Y. F. O., &amp; Ninagawa, K. (2022). <i>Negotiation Method Including Elicitation and System for
-	         Implementing</i>. A system for negotiation under uncertainty with
-	        elicitation-during-negotiation support using the Value of Information
-	        concept. (50%). </span></div>
+	         Implementing</i>.  (50%). </span></div>
+
+<details class="patent-explain">
+  <summary>Summary, diagram &amp; how it works</summary>
+  <p class="patent-short">A negotiating agent that starts with an uncertain model of its user's preferences and, during the negotiation, asks the user a question only when the question's value of information exceeds the user's interruption threshold.</p>
+  <figure class="patent-fig"><img src="https://yasserfarouk.github.io/images/patents/elicitation.svg" alt="Loop diagram: an agent with an uncertain user utility function generates an offer, scores a candidate query by its value of information, and either asks the user (VOI above the interruption threshold) and updates the utility function, or sends the offer to the opponent." loading="lazy" decoding="async" /></figure>
+  <div class="patent-details"><p>An AI negotiator acts on a utility function (Ufun) that describes what its user prefers, and at the start of a negotiation this function may be uncertain. According to the publication, earlier approaches either query the user only about how valuable individual parameters are, or need extensive feedback that reduces usability in time-sensitive negotiations.</p>
+<p>In this system the agent receives a user Ufun that contains uncertainty and generates offers from it. It decides whether more information from the user is needed. If so, it identifies a candidate query (for example, a comparison between two alternative outcomes), computes the query's value of information (VOI), and compares the VOI with an interruption threshold:</p>
+<ul>
+  <li>if the VOI is above the threshold, the query is sent to the user and the answer is used to update the user's Ufun;</li>
+  <li>otherwise, the generated offer is sent to the opponent without disturbing the user.</li>
+</ul>
+<p>The interruption threshold reflects how much the user tolerates interruptions and can change during the negotiation, for example when the user sets a new value. The agent may also estimate the opponent's Ufun from the opponent's offers and take it into account when generating offers. In a variant, the threshold sets how many queries may be asked, and the set of queries to send is chosen from their VOI values and the threshold. According to the publication, this gives greater flexibility and shorter training time than other approaches.</p>
+</div>
+</details>
+
 
 
 <div class="patent-meta">

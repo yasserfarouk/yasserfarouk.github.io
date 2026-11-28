@@ -10,6 +10,7 @@
 % ------------------------------------------------------------
 
 @book{mohammad2015dataminingbook,
+	abstract = {This book explores an approach to social robotics based solely on autonomous unsupervised techniques and positions it within a structured exposition of related research in psychology, neuroscience, HRI, and data mining. The authors present an autonomous and developmental approach that allows the robot to learn interactive behavior by imitating humans using algorithms from time-series analysis and machine learning. The first part provides a comprehensive and structured introduction to time-series analysis, change point discovery, motif discovery and causality analysis focusing on possible applicability to HRI problems. Detailed explanations of all the algorithms involved are provided with open-source implementations in MATLAB enabling the reader to experiment with them. Imitation and simulation are the key technologies used to attain social behavior autonomously in the proposed approach. Part two gives the reader a wide overview of research in these areas in psychology, and ethology. Based on this background, the authors discuss approaches to endow robots with the ability to autonomously learn how to be social. Data Mining for Social Robots will be essential reading for graduate students and practitioners interested in social and developmental robotics.},
 	keywords = {book},
 	focus = {robotics},
 	author = {Yasser Mohammad and Toyoaki Nishida},
@@ -22,6 +23,7 @@
 }
 
 @book{nishida2014conversational,
+	abstract = {This book covers an approach to conversational informatics which encompasses science and technology for understanding and augmenting conversation in the network age. A major challenge in engineering is to develop a technology for conveying not just messages but also underlying wisdom. Relevant theories and practices in cognitive linguistics and communication science, as well as techniques developed in computational linguistics and artificial intelligence, are discussed.},
 	keywords = {book},
 	focus = {robotics},
 	author = {Toyoaki Nishida and Atsushi Nakazawa and Yoshimasa Ohmoto and
@@ -38,6 +40,7 @@
 % ------------------------------------------------------------
 
 @phdthesis{mohammad2009phd,
+	abstract = {The goal of the research described in this dissertation is to design and evaluate a novel control architecture for autonomous interactive robots and agents that allows the robot/agent to learn natural interaction protocols (both implicit and explicit) using unsupervised machine learning and data mining techniques. A natural interaction protocol can be roughly defined as a kind of multi-scale synchrony between interaction partners; that resembles human interaction mechanisms and allows untrained humans to interact seamlessly with robots and agents that employ it. Our main application domain in this dissertation is learning and executing humanlike nonverbal interaction protocols. Learning is achieved in three stages: 1. In the first stage (Interaction Bubbling), the robot tries to discover the basic actions related to the interaction by watching human-human data collected in a specific kind of interactive situations (e.g. an expert trying to explain an assembly task to a novice human). The algorithms used in this stage are based on unsupervised discovery of change points and recurring motifs in time series. 2. During the second stage (Interaction Structure Learning), the robot builds a hierarchical dynamical/probabilistic system describing the interaction protocol used in this kind of interactions at several time scales and levels of abstraction. (e.g. body alignment, gaze control, proximities, etc). The resulting model is completely grounded in robot’s experience as all the algorithms used to generate it are unsupervised and sensor-driven. 3. The third stage of the robot development (Adaptation through Interaction) involves adjustment of the parameters of the hierarchical dynamical system learned in the second stage during actual interactions with human partners in the same kind of interactions. The first two stages of the development are offline and require no interaction between the robot/agent and human partners and they are referred to as the Learning by Watching phases. The third phase requires real world interaction between the robot and human partners. The combined operation of learning performed by the complete system is called Autonomous Development of Natural Interactive Behavior (ADNIB). After learning, a simulation-theory inspired algorithm is used to drive the robot in real interactions. This algorithm combines both bottom-up and top-down activation approaches. To support this grounded learning and control system the proposed architecture uses only unsupervised learning techniques in all its components. This architecture is called the Embodied Interactive Control Architecture (EICA) and is designed as a set of abstraction levels called Levels of Specification. The lowest level of specification is called L0 EICA and it was designed as a generic reactive robotic architecture to support a common action integration and synchronization mechanism between different processes in the robot. The level of specification responsible of implementing ADNIB is called Li EICA. The system was intensively evaluated in four steps. Firstly, every developed algorithm or subsystem was evaluated using both synthetic and real world data. Secondly, L0 EICA was used to develop a base reactive gaze controller and evaluated using both simulation and real world experiments and showed human-like behavior. Thirdly, every stage of ADNIB as implemented in Li EICA was evaluated separately using simulations and real world studies. Finally, the learned system was evaluated in two different scenarios (guided navigation and explanation situations) and compared to the simpler L0 EICA controller in terms of naturalness of robot’s final behavior.},
 	keywords = {thesis},
 	focus = {robotics},
 	author = {Yasser Mohammad},
@@ -60,6 +63,8 @@
 % ------------------------------------------------------------
 
 @article{mohammad2026tau,
+	file = {mohammad2026tau_preprint.pdf},
+	filelabel = {Preprint},
 	abstract = {With the widespread adoption of AI in industrial and business
 	            operations, finding methods to reach agreement between
 	            intelligent agents representing self-interested entities in a
@@ -94,6 +99,7 @@
 }
 
 @inproceedings{aydogan2026anac2025,
+	abstract = {This paper presents the primary research challenges and key findings from the 15th International Automated Negotiating Agents Competition (ANAC 2025), one of the official competitions of IJCAI 2025. We focus on two critical domains: multideal negotiations and the development of agents capable of concurrent negotiation within complex supply chain management environments. Furthermore, this work analyzes the results of the competition and outlines strategic directions for future iterations.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Reyhan Aydo{\u{g}}an and Tim Baarslag and Tamara C. P. Florijn and
@@ -110,6 +116,7 @@
 }
 
 @article{mohammad2025generativeai,
+	abstract = {Negotiation is ubiquitous in business and industrial operations. Automating these operations generates value by enhancing the speed and profitability of agreements between economic actors. Most advances in automated negotiation up to this point have focused on Game-Theoretic and Decision-Theoretic approaches leading to some drawbacks including (1) rigid negotiation protocols. (2) Context-blindness due to the difficulty of incorporating market information effectively for preference evaluation. This leads to suboptimal negotiation actions and eventually to lost value (money on the table). Generative AI allows us to tackle both problems leading to better negotiation protocols and strategies, easier adoption and higher business value. This paper introduces our vision and approach to achieve this result and presents a specific use cases in procurement.},
 	keywords = {journal},
 	focus = {negotiation,digitaltwin},
 	author = {Yasser Mohammad and Haifeng Chen and Ryota Higa and Tomohito Ando
@@ -121,6 +128,7 @@
 }
 
 @article{petch2025hflgan,
+	abstract = {This paper introduces a novel approach for training generative adversarial networks using federated machine learning. Generative adversarial networks have gained plenty of attention in the research community especially with their abilities to produce high quality synthetic data for a variety of use-cases. Yet, when combined with federated learning, those models suffer from degradation in both training time and quality of results. To address this challenge, this paper introduces a novel approach that uses hierarchical learning techniques to enable the efficient training of federated GAN models. The proposed approach introduces an innovative mechanism that dynamically clusters participant clients to edge servers as well as a novel multi-generator GAN architecture that utilizes non-identical model aggregation stages. The proposed approach has been evaluated on a number of benchmark datasets to measure its performance on higher numbers of participating clients. The results show that HFL-GAN outperforms other comparative state-of-the-art approaches in the training of GAN models in complex non-IID federated learning settings.},
 	keywords = {journal},
 	focus = {timeseries,machinelearning},
 	author = {Lewis Petch and Ahmed Moustafa and Xinhui Ma and Yasser Mohammad},
@@ -134,6 +142,7 @@
 }
 
 @article{hamdi2023octopamine,
+	abstract = {The two-spotted spider mite (TSSM), Tetranychus urticae Koch (Acari: Tetranychidae), is an agricultural pest distributed almost worldwide. Because of the frequent use of synthetic pesticides for its control, it has developed resistance to almost all types of active ingredients, making its chemical control very difficult. RNA interference (RNAi) is a sequence-specific gene silencing process triggered by double-stranded RNA (dsRNA). Since RNAi is induced in TSSM by orally ingested dsRNA, the use of dsRNA with sequences specific to essential genes in TSSM has potential as an alternative to synthetic pesticides. Here, we evaluated the effects of RNAi targeting the TSSM gene encoding a β-adrenergic-like octopamine receptor (TuOctβ2R), a target of the synthetic pesticide amitraz, by oral administration of dsRNA for the gene (dsTuOctβ2R). Survival and fecundity rates and feeding activity in mites fed on dsTuOctβ2R were significantly lower than those in a control group fed on dsRNA targeting an intergenic region, even in an amitraz-resistant population. Mites fed on dsTuOctβ2R moved significantly faster than the controls, suggesting that downregulation of TuOctβ2R induces hyperactivity while suppressing feeding behavior. These results indicate that the TuOctβ2R gene is a possible candidate for RNAi-based biopesticides to control TSSM.},
 	keywords = {journal},
 	author = {Faten Abdelsalam Hamdi and Kosuke Kataoka and Yuka Arai and Naoki
 	          Takeda and Masanobu Yamamoto and Yasser F. O. Mohammad and
@@ -148,6 +157,7 @@
 }
 
 @article{mohammad2023optimaltime,
+	file = {mohammad2023optimaltime.pdf},
 	abstract = {Recent years are showing increased adoption of AI technology to
 	            automate business and production processes thanks to the recent
 	            successes of machine learning techniques. This leads to increased
@@ -235,6 +245,7 @@
 }
 
 @article{mohammad2019selecting,
+	abstract = {Activity recognition from sensors is a classification problem over time-series data. Some research in the area utilize time and frequency domain handcrafted features that di ff er between datasets. Another categorically di ff erent approach is to use deep learning methods for feature learning. This paper explores a middle ground in which an o ff -the- shelf feature extractor is used to generate a large number of candidate time-domain features followed by a feature selector that was designed to reduce the bias toward specific classification techniques. Moreover, this paper advocates the use of features that are mostly insensitive to sensor orientation and show their applicability to the activity recognition problem. The proposed approach is evaluated using six di ff erent publicly available datasets collected under various conditions using di ff erent experimental protocols and shows comparable or higher accuracy than state-of-the-art methods on most datasets but usually using an order of magnitude fewer features.},
 	keywords = {journal},
 	focus = {timeseries},
 	author = {Yasser F. O. Mohammad and Kazunori Matsumoto and Keiichiro Hoashi},
@@ -309,6 +320,7 @@
 }
 
 @article{mohammad2015mimicking,
+	abstract = {Understanding human interactive behavior is a key technology required for future robots. To achieve this goal, the robot should be able to recognize key patterns in human-human interactions. Moreover, the robot should be able to generate similar behaviors during its interaction with human partners. In this paper, an unsupervised system is proposed that allows the robot to build a generative model of the interaction protocol using interaction records. A system is evaluated in a guided navigation task and is shown to successfully learn the underlying interaction protocol.},
 	keywords = {journal},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -322,6 +334,7 @@
 }
 
 @article{mohammad2015whyimitate,
+	abstract = {How we perceive robots affects how we interact with them and vice versa. This leads us to hypothesize that imitating a robot (back imitation) would affect human’s perception of this robot. More specifically, we suggest that it would lead to the attribution to a higher imitative skill to the robot when it subsequently imitates the human. Given that one of the major challenges in learning from demonstration (imitation) in robotics is the limited number of training examples that the demonstrator is usually willing to provide, it would be beneficial to design the interaction context in such a way to increase human’s subjective evaluation of the robot’s imitative skills and back-imitation may be a way to achieve that. Three studies were conducted—involving 78 subjects and 150 HRI sessions—to evaluate the effect of back imitation on human’s perception of the robot along several dimensions including imitation skill, motion human likeness, interaction quality, humanness and likability. These studies show that people who imitated the robot for few minutes assigned it later higher imitative skill and motion human-likeness. Moreover, back imitation was shown to lead to higher intention of future interaction. The paper reports the results of these studies and discusses their implications for the design of imitation interactions.},
 	keywords = {journal},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -399,6 +412,7 @@
 }
 
 @article{mohammad2012fluidjournal,
+	abstract = {Research in learning from demonstrations has focused primarily on the question of how to utilize demonstrations to learn new behavior assuming that the demonstrator (teacher) explicitly teaches the learner. In this paper, we focus our attention on learning from unplanned demonstrations. In such cases, the learner has to take the initiative and decide for itself what actions of the—assumed unaware—demonstrator are to be learned. Moreover, the actions of the demonstrator are not pre-segmented and the learner needs to discover the boundaries of interesting behaviors without any help from the demonstrator. We propose a fluid imitation engine that augments a traditional LfD system. The proposed engine casts the problem as a well-defined constrained motif discovery problem subject to constraints that are driven from object and behavior saliency, as well as behavior relevance to the learner’s goals and abilities. Relation between perceived behaviors of the demonstrator and changes in objects in the environment is quantified using a change-causality test that is shown to provide better results compared to traditional g-causality tests. The main advantage of the proposed system is that it can naturally combine information from all available sources including low-level saliency measures and high-level goal-driven relevance constraints. The paper also reports a series of experiments to evaluate the utility of the proposed engine in learning navigation tasks with increasing complexity using both simulated and real world robots.},
 	keywords = {journal},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -487,6 +501,7 @@
 }
 
 @article{mohammad2009constrainedmotif,
+	file = {mohammad2009constrainedmotif.pdf},
 	abstract = {The goal of motif discovery algorithms is to efficiently find
 	            unknown recurring patterns. In this paper we focus on motif
 	            discovery in time series. Most available algorithms cannot
@@ -527,6 +542,7 @@
 }
 
 @article{mohammad2009combining,
+	abstract = {The success of social robots in achieving natural coexistence with humans depends on both their level of autonomy and their interactive abilities. Although a lot of robotic architectures have been suggested and many researchers have focused on human–robot interaction, a robotic architecture that can effectively combine interactivity and autonomy is still unavailable. This paper contributes to the research efforts toward this architecture in the following ways. First a theoretical analysis is provided that leads to the notion of co-evolution between the agent and its environment and with other agents as the condition needed to combine both autonomy and interactivity. The analysis also shows that the basic competencies needed to achieve the required level of autonomy and the envisioned level of interactivity are similar but not the same. Secondly nine specific requirements are then formalized that should be achieved by the architecture. Thirdly a robotic architecture that tries to achieve those requirements by utilizing two main theoretical hypothesis and several insights from social science, developmental psychology and neuroscience is detailed. Lastly two experiments with a humanoid robot and a simulated agent are reported to show the potential of the proposed architecture.},
 	keywords = {journal},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -540,6 +556,7 @@
 }
 
 @article{mohammad2009interactiveperception,
+	abstract = {The detection of a human’s intended behavior is one of the most important skills that a social robot should have in order to become acceptable as a part of human society, because humans are used to understand the actions of other humans in a goal-directed manner and they will expect the social robot to behave similarly. A breakthrough in this area can advance several research branches related to social intelligence such as learning by imitation and mutual adaptation. To achieve this goal the robot needs to integrate all possible evidence of intention and neglect the unintended behavior, and a complete solution should use low-level signal processing and high-level reasoning. This work explores the low-level signal processing part of the solution by proposing an interactive adaptive perception scheme that uses four important features of human behavior to amplify the signals originating from intended behavior with respect to signals originating from unintended behavior and other noise sources such as instrumental noise. This work follows the vision that intelligence is not only a function of a centralized sophisticated artificial brain, but can be presented in different forms in the entire robot including its perception and motion systems (the mind is not contained in the brain, but distributed in every cell in the body). A simple example of using the proposed scheme was implemented and the results of two experiments with it are also presented.},
 	keywords = {journal},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
 	title = {Interactive Perception for Amplification of Intended Behavior in
@@ -588,6 +605,7 @@
 }
 
 @article{nishida2006embodiedknowledge,
+	abstract = {We describe attempts to have robots behave as embodied knowledge media that will permit knowledge to be communicated through embodied interactions in the real world. The key issue here is to give robots the ability to associate interactions with information content while interacting with a communication partner. Toward this end, we present two contributions in this paper. The first concerns the formation and maintenance of joint intention, which is needed to sustain the communication of knowledge between humans and robots. We describe an architecture consisting of multiple layers that enables interaction with people at different speeds. We propose the use of an affordance-based method for fast interactions. For medium-speed interactions, we propose basing control on an entrainment mechanism. For slow interactions, we propose employing defeasible interaction patterns based on probabilistic reasoning. The second contribution is concerned with the design and implementation of a robot that can listen to a human instructor to elicit knowledge, and present the content of this knowledge to a person who needs it in an appropriate situation. In addition, we discuss future research agenda toward achieving robots serving as embodied knowledge media, and fit the robots-as-embodied-knowledgemedia view in a larger perspective of Conversational Informatics.},
 	keywords = {journal},
 	focus = {robotics},
 	author = {Toyoaki Nishida and Kazunori Terada and Takashi Tajima and Makoto
@@ -604,6 +622,7 @@
 }
 
 @article{ashraf2022gemminer,
+	abstract = {Genome-Scale Metabolic Models (GEMs) contain the known chemical reactions in the studied cell or organism. GEMs can be extended to include more biological processes, such as protein translation and secretion. Therefore, GEMs should be integrated with kinetic parameters to couple the metabolic fluxes with the new biological processes. Searching for these kinetics parameters takes a long time. Now millions of scientific papers are available online in the PubMed database. This tremendous amount of current information with text mining approaches creates new opportunities for finding kinetic information that improves GEMs predictions. This paper introduces GEMminer that uses text mining approaches to find this kinetic information based on the user-defined queries and filter keywords. We have validated the accuracy of GEMminer with a manually curated list of GEM papers. Additionally, we have demonstrated that GEMminer can be used to search for kinetic parameters in the protein secretory machinery in yeast, even though there is no available database containing such parameters. These results show that the proposed GEMminer toolbox is a good search tool in PubMed with user-defined queries and filters.},
 	keywords = {localjournal},
 	focus = {timeseries},
 	author = {Zaynab M. Ashraf and Yasser F. Mohamed and Ibrahim E. Elsemman},
@@ -617,6 +636,7 @@
 }
 
 @article{gadelrab2020face,
+	abstract = {Recent advances in face recognition are mostly based on deep methods that require large datasets for training. This paper presents a novel method that combines Gabor-features, feature selection and kernel selection to achieve comparable performance on smaller datasets.The paper compares different feature selection methods in this context.The problem tackled in this paper is achieving accurate face recognition with limited computational resources. By “limited" computational resources we mean low computational power (i.e. memory, CPU ops) during both system training and evaluation. Noted that we are not competing against deep learning systems in term of accuracy but we provided a middle ground between hand-coded fast feature extraction and learning based deep learning in terms of both speed and accuracy.To achieve this goal, we propose “kernel selection" as the main method to reduce the dimensionality of the classification problem faced by the final classifier in the FR system. Kernel selection is the process of eliminating less important Gabor kernels for classification while keeping the level of accuracy achievable. Kernel selection differs from traditional feature selection in measuring the value of complete kernels consisting of several features together. Because of its structured nature, Kernel selection has the advantage of eliminating the need to evaluate complete Gabor kernels reducing the computational cost of the system compared with traditional feature selection methods.},
 	keywords = {localjournal},
 	focus = {timeseries},
 	author = {Alyaa A. S. Gad-Elrab and Yasser F. O. Mohammad and Moumen T.
@@ -764,6 +784,7 @@
 }
 
 @inproceedings{aydogan2025anac2024,
+	abstract = {This paper introduces the main research challenges and results of the 15th International Automated Negotiating Agents Competition (ANAC 2024). The main challenges addressed are learning the reservation value in bilateral negotiation and designing a factory agent employing concurrent negotiation in supply chain management. Additionally, it outlines the future research directions for the competition.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Reyhan Aydo{\u{g}}an and Tim Baarslag and Tamara C. P. Florijn and
@@ -781,6 +802,7 @@
 }
 
 @inproceedings{mohammad2024generalist,
+	abstract = {Reinforcement learning has been used to create competitive strategies for a variety of games ranging from zero-sum two-player complete-information games to multiagent incomplete information games. Most of these advances were achieved in computer and board games with clear-cut rules and environmental contexts. Extending these successes to business applications proved to be tricky in many cases because of the complexities introduced by the real world including scalability problems, changing game rules, and preference elicitation issues. In this paper, we propose a new game that can be used to benchmark RL and MARL methods. This game involves automated negotiation in a supply-chain management context.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Yasser Mohammad and Shinji Nakadai and Amy Greenwald},
@@ -857,6 +879,7 @@
 }
 
 @inproceedings{aydogan2022anac13,
+	abstract = {An international competition for negotiating agents has been organized for years to facilitate research in agent-based negotiation and to encourage the design of negotiating agents that can operate in various scenarios. The 13th International Automated Negotiating Agents Competition (ANAC 2022) was held in conjunction with IJCAI2022. In ANAC2022, we had two leagues: Automated Negotiation League (ANL) and Supply Chain Management League (SCML). For the ANL, the participants designed a negotiation agent that can learn from the previous bilateral negotiation sessions it was involved in. In contrast, the research challenge was to make the right decisions to maximize the overall profit in a supply chain environment, such as determining with whom and when to negotiate. This chapter describes the overview of ANL and SCML in ANAC2022, and reports the results of each league, respectively.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Reyhan Aydo{\u{g}}an and Tim Baarslag and Katsuhide Fujita and
@@ -907,6 +930,7 @@
 }
 
 @inproceedings{sengupta2022transfer,
+	abstract = {With the availability of domain specific historical negotiation data, the practical applications of machine learning techniques can prove to be increasingly effective in the field of automated negotiation. Yet a large portion of the literature focuses on domain independent negotiation and thus passes the possibility of leveraging any domain specific insights from historical data. Moreover, during sequential negotiation, utility functions may alter due to various reasons including market demand, partner agreements, weather conditions, etc. This poses a unique set of challenges and one can easily infer that one strategy that fits all is rather impossible in such scenarios. In this work, we present a simple yet effective method of learning an end-to-end negotiation strategy from historical negotiation data. Next, we show that transfer learning based solutions are effective in designing adaptive strategies when underlying utility functions of agents change. Additionally, we also propose an online method of detecting and measuring such changes in the utility functions. Combining all three contributions we propose an adaptive automated negotiating agent framework that enables the automatic creation of transfer learning based negotiating agents capable of adapting to changes in utility functions. Finally, we present the results of an agent generated using our framework in different ANAC domains with 100 different utility functions each and show that our agent outperforms the benchmark score by domain independent agents by 6 .},
 	keywords = {conference},
 	focus = {negotiation,machinelearning},
 	author = {Ayan Sengupta and Shinji Nakadai and Yasser Mohammad},
@@ -923,6 +947,7 @@
 }
 
 @inproceedings{heracleous2022gan,
+	abstract = {Automatic recognition of human emotions is of high importance in human-computer interaction (HCI) due to its applications in real-world tasks. Previously, several studies have been introduced to address the problem of emotion recognition using several kinds of sensors, feature extraction methods, and classification techniques. Specifically, emotion recognition has been reported using audio, vision, text, and biosensors. Although, using acted emotion signals, significant improvements have been achieved, emotion recognition still faces low performance due to the lack of real data and limited data size. To address this problem, in this study data augmentation is investigated based on Generative Adversarial Networks (GANs). For classification the Vision Transformer (ViT) is being used. ViT has originally been applied for image classification, but in the current study is being adopted for emotion recognition. The proposed methods have been evaluated using the English IEMOCAP and the Japanese JTES speech corpora and showed significant improvements when data augmentation has been applied.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Satoru Fukayama and Jun Ogata and Yasser
@@ -939,6 +964,7 @@
 }
 
 @inproceedings{ahmed2022endtoend,
+	abstract = {Safe navigation through human crowds is key to enabling practical mobility ubiquitously. The Deep Reinforcement Learning (DRL) and the End-to-End (E2E) approaches to goal-oriented robot navigation have the potential to render policies able to tackle localization, path planning, obstacle avoidance, and adaptation to change in unison. In this paper, we report an architecture based on convolutional units and residual blocks being able to enhance adaptability to unseen and dynamic human environments. In particular, our scheme outperformed the state-of-the-art baselines SOADRL and NAVREP by about 13 and 18 on average success rate, respectively, throughout 27 unseen and dynamic navigation instances. Furthermore, our approach avoids the explicit encoding of positions and trajectories of moving humans compared to the standard models. Our results show the potential to render adaptive and generalizable policies for unknown and dynamic human environments.},
 	keywords = {conference},
 	focus = {robotics,machinelearning},
 	author = {Abdullah Ahmed and Yasser F. O. Mohammad and Victor Parque and
@@ -993,6 +1019,7 @@
 }
 
 @inproceedings{heracleous2021pairwise,
+	abstract = {In the current study, a novel approach for speech emotion recognition is proposed and evaluated. The proposed method is based on multiple pairwise classifiers for each emotion pair resulting in dimensionality and emotion ambiguity reduction. The method was evaluated using the state-of-the-art English IEMOCAP corpus and showed significantly higher accuracy compared to a conventional method.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Yasser Mohammad and Akio Yoneyama},
@@ -1008,6 +1035,7 @@
 }
 
 @inproceedings{aydogan2020anac2019,
+	abstract = {The Automated Negotiating Agents Competition (ANAC) is a yearly-organized international contest in which participants from all over the world develop intelligent negotiating agents for a variety of negotiation problems. To facilitate the research on agent-based negotiation, the organizers introduce new research challenges every year. ANAC 2019 posed five negotiation challenges: automated negotiation with partial preferences, repeated human-agent negotiation, negotiation in supply-chain management, negotiating in the strategic game of Diplomacy, and in the Werewolf game. This paper introduces the challenges and discusses the main findings and lessons learnt per league.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Reyhan Aydo{\u{g}}an and Tim Baarslag and Katsuhide Fujita and
@@ -1029,6 +1057,7 @@
 }
 
 @inproceedings{heracleous2020multilingual,
+	abstract = {The current study focuses on multilingual speech emotion recognition using realistic emotional speech extracted from English, Italian, and Spanish films. Two novel methods are proposed, which exploit language information and emotion information. In the first method, features specific to the three languages are concatenated with emotion-specific features and applied using a common extremely randomized trees (ERT) classifier to recognize five emotions. In the second method, a stacked generalization ensemble (SGE) with two ERTs for language and emotion are employed. On top, another ERT is used as a meta-classifier for the final recognition of five emotions. Using the feature fusion-based method, a 73.3 unweighted average recall (UAR) was achieved. This result is very promising and superior to the UAR obtained by human evaluation (71.8 for Italian instances). When using the SGE-based method, a 69.2 UAR was achieved, which is closely comparable to the human evaluation results.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Yasser Mohammad and Akio Yoneyama},
@@ -1046,6 +1075,7 @@
 }
 
 @inproceedings{heracleous2020empirical,
+	abstract = {The current empirical study focuses on speech emotion recognition using speech data extracted from video clips. Although many studies reported speech emotion recognition, the majority of the studies presented were based on using acted and clean speech. A more challenging and realistic task would be using spontaneous noisy speech from video clips. In the current study, the modern and state-of-the-art i-vector features are applied and experimentally evaluated. Comparisons with the widely used low-level descriptors (LLDs) and functionals are also presented. To improve the classification accuracy, a method based on late fusion is investigated. Using the proposed method, higher accuracies were achieved compared to the sole use of individual features. For classification, a fully connected deep neural network (DNN) with several hidden layers was used.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Kohichi Takai and Yanan Wang and Keiji
@@ -1122,6 +1152,7 @@
 }
 
 @inproceedings{rayan2019multidimensional,
+	abstract = {Constrained motif discovery was proposed as an unsupervised method for efficiently discovering interesting recurrent patterns in time-series. The de-facto standard way to calculate the required constraint on motif occurrence locations is change point discovery. This paper proposes the use of time-series complexity for finding the constraint and shows that the proposed approach can achieve higher accuracy in localizing motif occurrences and approximately the same accuracy for discovering different motifs at three times the speed of change point discovery. Moreover, the paper proposes a new extension of the permutation entropy for estimating time-series complexity to multi-dimensional time-series and shows that the proposed extension outperforms the state-of-the-art multi-dimensional permutation entropy approach both in speed and usability as a motif discovery constraint.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Yomna Rayan and Yasser F. O. Mohammad and Samia A. Ali},
@@ -1202,6 +1233,7 @@
 }
 
 @inproceedings{heracleous2019deepcnn,
+	abstract = {Speech emotion recognition is a task designed to automatically identify human emotions in spoken utterances. The current study focuses on speech emotion recognition based on deep convolutional neural networks (DCNNs) and extremely randomized trees. Specifically, we propose a method based on DCNN, which extracts informative features from the speech signal, and those features are then used by an extremely randomized trees classifier for emotion recognition. The CNNs are a special variant of conventional feed-forward deep neural networks (DNNs), and have been used in many speech applications. Another method is also proposed which integrates DCNN with i-vectors for emotion recognition. The proposed methods were evaluated using the state-of-the-art English IEMOCAP and FAU Aibo German emotional corpora for the recognition of four and five emotions, respectively. When using the IEMOCAP English corpus and DCNN with extremely randomized trees, a 63.9 unweighted average recall (UAR) was obtained. In the case of using the German children’s Aibo corpus, a 61.8 UAR was achieved. These results are very promising showing the effectiveness of the proposed methods in speech emotion recognition. The proposed methods were compared with a baseline approach based on support vector machines (SVM), and they showed superior performance.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Yasser Mohammad and Akio Yoneyama},
@@ -1219,6 +1251,7 @@
 }
 
 @inproceedings{mohammad2019scmworld,
+	abstract = {In the very near future, we anticipate that more and more artificially intelligent agents will be deployed to represent individuals and institutions. Automated negotiation environments are a mechanism by which to coordinate the behavior of such agents. Most existing work on automated negotiation assumes a context that is predefined, and hence, static. This paper focuses on the dynamic case, which we call situated negotiation , where agents need to decide not only how to negotiate, but with whom, and about what. We describe a common benchmark simulation environment for evaluating situated negotiation strategies, and evaluate several baseline strategies in the proposed environment.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Yasser Mohammad and Enrique {Areyan Viqueira} and Nahum Alvarez
@@ -1237,6 +1270,7 @@
 }
 
 @inproceedings{viqueira2019empirical,
+	abstract = {We introduce a methodology for the design of parametric mechanisms, which are multiagent systems inhabited by strategic agents, with knobs that can be adjusted to achieve specific goals. We assume agents play approximate equilibria, which we estimate using the probably approximately correct learning framework. Under this assumption, we further learn approximately optimal mechanism parameters. We do this theoretically, assuming a finite design space, and heuristically, using Bayesian optimization (BO). Our BO algorithm incorporates the noise associated with modern concentration inequalities, such as Hoeffding’s, into the underlying Gaussian process. We show experimentally that our search techniques outperform standard baselines in a stylized but rich model of advertisement exchanges.},
 	keywords = {conference},
 	focus = {negotiation,multiagent},
 	author = {Enrique {Areyan Viqueira} and Cyrus Cousins and Yasser Mohammad
@@ -1318,6 +1352,7 @@
 }
 
 @inproceedings{heracleous2018comparative,
+	abstract = {Spoken language identification is the process by which the language in a spoken utterance is recognized automatically. Spoken language identification is commonly used in speech translation systems, in multi-lingual speech recognition, and in speaker diarization. In the current paper, spoken language identification based on deep learning (DL) and the i-vector paradigm is presented. Specifically, a comparative study is reported, consisting of experiments on language identification using deep neural networks (DNN) and convolutional neural networks (CNN). Also, the integration of the two methods into a complete system is investigated. Previous studies demonstrated the effectiveness of using DNN in spoken language identification. However, to date, the integration of CNN and i-vectors in language identification has not been investigated. The main advantage of using CNN is that fewer parameters are required compared to DNN. As a result, CNN is cheaper in terms of memory and the computational power needed. The proposed methods are evaluated on the NIST 2015 i-vector Machine Learning Challenge task for the recognition of 50 in-set languages. Using DNN, a 3.55 equal error rate (EER) was achieved. The EER when using CNN was 3.48 . When DNN and CNN systems were fused, an EER of 3.3 was obtained. The results are very promising, and they also show the effectiveness of using CNN and i-vectors in spoken language identification. The proposed methods are compared to a baseline method based on support vector machines (SVM) and they demonstrated significantly superior performance.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Kohichi Takai and Keiji Yasuda and Yasser
@@ -1333,6 +1368,7 @@
 }
 
 @inproceedings{heracleous2018crf,
+	abstract = {The task of an automatic language identification (LID) system is to automatically identify the language in a spoken utterance. Language identification can be applied as front-end to speech-to-speech translation systems, in speaker diarization, and at call centers to automatically route incoming calls to appropriate native speaker operators. In the current study, a method for automatic language identification based on i-vector paradigm and conditional random fields (CRF) is presented. CRF belong to discriminative classifiers and use an exponential distribution to model a sequence given the observation sequence. This allows non-independent observations, and allows also non-local dependencies between state and observation. When the proposed method is evaluated on the NIST 2015 i-vector Machine Learning Challenge task for the recognition of 50 in-set languages, a 3.7 equal error rate (EER) (i.e., miss probability equal to false alarms) is achieved. Using support vector machines (SVM) a 5.2 EER, using probabilistic linear discriminant analysis (PLDA) a 6.7 EER, and when using convolutional neural networks (CNN) a 4.2 EER are achieved.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Yasser Mohammad and Kohichi Takai and Keiji
@@ -1441,6 +1477,7 @@
 }
 
 @inproceedings{mohammad2017kitchen,
+	abstract = {Activity recognition from smart devices and wearable sensors is an active area of research due to the widespread adoption of smart devices and the benefits it provide for supporting people in their daily lives. Many of the available datasets for fine-grained primitive activity recognition focus on locomotion or sports activities with less emphasis on real-world day-to-day behavior. This paper presents a new dataset for activity recognition in a realistic unmodified kitchen environment. Data was collected using only smart-watches from 10 lay participants while they prepared food in an unmodified rented kitchen. The paper also providing baseline performance measures for different classifiers on this dataset. Moreover, a deep feature learning system and more traditional statistical features based approaches are compared. This analysis shows that – for all evaluation criteria – data-driven feature learning allows the classifier to achieve best performance compared with hand-crafted features.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Yasser F. O. Mohammad and Kazunori Matsumoto and Keiichiro Hoashi},
@@ -1512,7 +1549,7 @@
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
-	title = {{MC\^{}2}: An Integrated Toolbox for Change, Causality and Motif
+	title = {{MC²}: An Integrated Toolbox for Change, Causality and Motif
 	         Discovery},
 	booktitle = {Trends in Applied Knowledge-Based Systems and Data Science ---
 	             29th International Conference on Industrial, Engineering and
@@ -1528,6 +1565,7 @@
 }
 
 @inproceedings{hussein2015variational,
+	abstract = {Learning from demonstration (LFD) is an active area of research in robotics. There are many approaches to LFD. One of the most widely used approaches is the combination of Gaussian Mixture Model learning for modeling and Gaussian Mixture Regression for behavior generation (GMM/GMR) due to its advantages including easy learning using Expectation Maximization and the simplicity of serializing learned behaviors as well as the ability to model internal correlations and constraints within the task. A critical parameter that affects the accuracy of learned behavior in GMM/GMR is the number of components in the mixture. A handful of approaches for selecting this number can be found in the literature including classical model selection methods like Bayesian Information Criteria and Akaik Information Criteria and more advanced methods including Dirichlet Process modeling. These approaches are either wasteful of computational resources or hard to implement. This paper introduces a LfD approach which uses GMM with a variational Bayesian Inference (VB) approach to select the number of Gaussians that best fit the data. The proposed method is compared to classical model selection approaches and a recently proposed symbolization based method and is shown to provide an appropriate balance between execution speed and model accuracy.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Mostafa Hussein and Yasser Mohammad and Samia A. Ali},
@@ -1542,6 +1580,7 @@
 }
 
 @inproceedings{nishida2015synthetic,
+	abstract = {Synthetic evidential study (SES) is a novel approach to understanding and augmenting collective thought process through substantiation by interactive media. It consists of a role-play game by participants, projecting the resulting play into a shared virtual space, critical discussions with mediated role-play, and componentization for reuse. We present the conceptual framework of SES, initial findings from a SES workshop, supporting technologies for SES, potential applications of SES, and future challenges.},
 	keywords = {conference},
 	author = {Toyoaki Nishida and Masakazu Abe and Takashi Ookaki and Divesh
 	          Lala and Sutasinee Thovutikul and Hengjie Song and Yasser F. O.
@@ -1563,6 +1602,7 @@
 }
 
 @inproceedings{mohammad2015gmm,
+	abstract = {Learning from Demonstration is an important technology for the new wave of robots that are envisioned to work side-by-side with workers in factories as well as social robots. Most available techniques for learning from demonstration rely on the existence of a training set of demonstrations that is assumed to be pre-segmented and is usually processed in batch. Another problem with most available methods is the need to set the model complexity used to model the motion. In this paper, we propose a solution to both problems based on incremental piecewise linear segmentation of the motion using an extension of the SWAB algorithm. Evaluation experiments show that the proposed method is able to generate motion models with adequate complexity without the need for model comparison methods and assuming incremental streaming of demonstrations rather than the availability of the complete training set in advance. The proposed method is applicable not only to robot learning from demonstration but to other industrial applications in which an accurate model of time variant data needs to be built from streaming input.},
 	award = {ICIAE 2015 Best Presentation},
 	keywords = {conference},
 	focus = {robotics},
@@ -1577,6 +1617,7 @@
 }
 
 @inproceedings{mohammad2014lengthrange,
+	abstract = {Motif discovery is the problem of finding unknown patterns that appear frequently in real valued timeseries. Several approaches have been proposed to solve this problem with no a-priori knowledge of the timeseries or motif characteristics. MK algorithm is the de facto standard exact motif discovery algorithm but it can discover a single motif of a known length. In this paper, we argue that it is not trivial to extend this algorithm to handle multiple motifs of variable lengths when constraints of maximum overlap are to be satisfied which is the case in many real world applications. The paper proposes an extension of the MK algorithm called MK++ to handle these conditions. We compare this extensions with a recently proposed approximate solution and show that it is not only guaranteed to find the exact top pair-motifs but that it is also faster. The proposed algorithm is then applied to several real-world time series.},
 	keywords = {conference},
 	focus = {timeseries},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -1625,6 +1666,7 @@
 }
 
 @inproceedings{lala2014jointactivity,
+	abstract = {To create embodied agents which exhibit realistic behaviour, we should first examine how humans behave with each other in the same context. In this paper, we define the context as navigating a virtual environment and using body movement as signals for communication. We undertake a novel experiment in which two humans play virtual basketball as a team in distributed locations, using only their bodies to navigate and execute tasks. Participants interact mainly through moving throughout the virtual world while passing a virtual ball. We propose that joint activity theory concepts are prevalent in virtual world communication, find evidence to support this hypothesis, and generate insights which can be used to create effective agents in the same type of environment. Even with a limited communication channel, it was found that the intention of players was able to be understood, which shows the existence of various joint activity theory concepts.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Divesh Lala and Toyoaki Nishida and Yasser F. O. Mohammad},
@@ -1702,6 +1744,7 @@
 }
 
 @inproceedings{tatsumi2014laughter,
+	abstract = {Our goal is to make a system to detect the times at which one almost laughed but he or she did not show their laughter on his/her face. We define this kind of laughter as hidden laughter. To accomplish this goal, we first tried making decision trees to detect one's amusement, the input data of which were physiological indices. We used 10-fold cross validation to evaluate the trees, and their accuracy was more than 70 . In addition, we investigated the effect of cultural background on the accuracy.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Shiho Tatsumi and Yasser F. O. Mohammad and Yoshimasa Ohmoto and
@@ -1815,6 +1858,7 @@
 }
 
 @inproceedings{mohammad2013correspondence,
+	abstract = {Learning from demonstrations (LfD) is receiving more attention recently as an important modality for teaching robots and other agents new skills by untrained users. A successful LfD system must tackle several problems including the decision about what and whom to imitate but, ultimately, it needs to reproduce the skill it learned solving the how to imitate problem. One promising approach to solving this problem is using Gaussian Mixture Modeling and Gaussian Mixture Regression for reproduction. Most available systems that utilize this approach rely on kinesthetic teaching or require the attachment of special markers to measure joint angles of the demonstrator. This bypasses the correspondence problem which is accounting for the difference in the kinematic model of the demonstrator and the learner. This paper presents a closed-form analytic solution to the correspondence problem for an upper-body of a humanoid robot that is general enough to be applicable to many available humanoid robots and reports the application of the method to a pose copying task executed by a NAO robot using Kinect recorded data of human demonstrations.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -1889,6 +1933,7 @@
 }
 
 @inproceedings{lala2013gesture,
+	abstract = {For natural human-agent interaction, the recognition of important gestures to facilitate communication is necessary. Recent advances in technology have made it possible to use the human body as a means for this interaction. In this paper, we combine techniques to create a process flow which can discover and extract a body gesture, create a low-dimensional model, and then use it to recognize body gestures provided in real-time. We show that this technique can be applied to a virtual basketball game, an environment which is highly dynamic and where the variation of gestures is high but the number of training samples is low. We demonstrate this technique to the extraction and recognition of a passing gesture.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Divesh Lala and Toyoaki Nishida and Yasser Mohammad},
@@ -2121,6 +2166,7 @@
 }
 
 @inproceedings{mohammad2010augmentedbayes,
+	file = {mohammad2010augmentedbayes.pdf},
 	abstract = {Research in robot navigation usually concentrates on
 	            implementing navigation algorithms that allow the robot to
 	            navigate without human aid. In many real world situations, it is
@@ -2157,6 +2203,7 @@
 }
 
 @inproceedings{mohammad2010threelayers,
+	abstract = {Designing robots that can interact with humans using natural nonverbal behavior is becoming an active area of research in HRI. Recently, the authors proposed a two stages process that enables the robot to learn spontaneous interaction protocols using unsupervised learning techniques. One problem of the proposed method was that it generates a large number of processes that must be run in parallel. Another problem was that the Interaction Structure Learning (ISL) algorithm, used in the second stage of the development process, can work only on single dimensional data and so limits the possible combinations of interaction primitive that can be used. In this paper we alleviate both problems by modifying the interaction protocol representation and the algorithm utilized in the second stage of development. The proposed representation uses processes that cut across interaction roles that require lower computational power. The proposed learning algorithm utilizes Granger-causality in a novel way to discover rules with variable delays in multidimensional data. The proposed algorithm was evaluated in comparison to the original ISL in gaze control during listening and is shown to provide the same level of performance in with less computational resources required.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -2202,6 +2249,7 @@
 }
 
 @inproceedings{mohammad2009simultaneous,
+	file = {mohammad2009simultaneous.pdf},
 	abstract = {To enable free natural communication between a human operator
 	            and a robot three problems must be faced: Firstly the robot have
 	            to know the actions it can do in the world. Secondly the robot
@@ -2571,6 +2619,7 @@
 }
 
 @inproceedings{mohammad2008twolayers,
+	abstract = {Behavior architectures are widely used to program interactive robots. In these architectures multiple behaviors are usually running concurrently so a mechanism for integrating the resulting actuation commands from these behaviors into actual actuation commands sent to the robot’s motor system must be faced. Different architectures proposed different action integration mechanisms that range from distributed to central integration. In this paper an analysis of the special requirements that HRI imposes on the action integration system is given. Based on this analysis a novelle hybrid action integration mechanism that combines distributed attention focusing with a fast central integration algorithm is presented in the framework of the EICA architecture. The proposed system was tested in a simulation of a listener robot that aimed to achieve human-like nonverbal listening behavior in real world interactions. The analysis of the system showed that the proposed mechanism can generate coherent human-like behavior while being robust against signal correlated noise.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -2585,6 +2634,7 @@
 }
 
 @inproceedings{mohammad2008naturallistening,
+	abstract = {The aim of this research is to develop a robot that can achieve natural listening behavior in real world environment relying only on the nonverbal aspects of the speaker (human) behavior. In this paper, a preliminary system that can simulate head movements during natural interactions on a Robovie II humanoid robot is reported along with its current limitations and the future directions of research toward improving the system and incorporating learning mechanisms into it.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser Mohammad and Toyoaki Nishida},
@@ -2660,6 +2710,7 @@
 }
 
 @inproceedings{mohammad2007naturaldraw,
+	abstract = {Drawing is a very natural activity of humans, and, despite the wide variety of drawing systems available on computers today, most of those systems lack the naturalness of the pencilpaper system. In this paper we present a new drawing interface that is easy for the human to use in a more natural way than the existing drawing interfaces. The proposed system is based on the Interactive Perception paradigm we developed for interfacing social robots to the humans.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser F. O. Mohammad and Toyoaki Nishida},
@@ -2716,6 +2767,7 @@
 }
 
 @inproceedings{mohammad2003kerberos,
+	abstract = {This paper investigates the famous TTP network authentication service Kerberos[1] to find out its structural weak points in order to suggest solutions for them. The solutions presented in this paper are used to infer the design criteria of a new better authentication system that is called Anubis after the cemetery guard in the pharonic myth.},
 	keywords = {conference},
 	focus = {robotics},
 	author = {Yasser Mohammad and Hany M. Harb and Yousef B. Mahdy and Montaser
@@ -2809,6 +2861,7 @@
 }
 
 @inproceedings{mohammad2024scmgame,
+	abstract = {Reinforcement learning has been used to create competitive strategies for a variety of games ranging from zero-sum two-player complete-information games to multiagent incomplete information games. Most of these advances were achieved in computer and board games with clear-cut rules and environmental contexts. Extending these successes to business applications proved to be tricky in many cases because of the complexities introduced by the real world including scalability problems, changing game rules, and preference elicitation issues. In this paper, we propose a new game that can be used to benchmark RL and MARL methods. This game involves automated negotiation in a supply-chain management context. The game is based on a realistic business problem which makes advances easier to apply in the real world. Another main advantage of the proposed game is that it can be configured to provide several types of challenges. We report the main design of the game and its RL interface as well as baseline results obtained using standard RL algorithms on it.},
 	keywords = {workshop},
 	focus = {negotiation,multiagent},
 	author = {Yasser Mohammad and Shinji Nakadai and Amy Greenwald},
@@ -2820,6 +2873,7 @@
 }
 
 @inproceedings{mohammad2024tentative,
+	abstract = {Automated Negotiation (AN) is an approach for reaching agreements between self-interested agents. Early work in automated negotiation focused on proving game-theoretic results for simplified negotiation scenarios (e.g. when all agents’ preferences are common knowledge). More recent research - with some exceptions - focuses on developing novel mediated negotiation mechanisms or effective strategies for the Alternating Offers Protocol (AOP) and its variations. Recently, the Tentative Acceptance Unique offers (TAU) protocol was proposed as an alternative to AOP with promising empirical results. In this paper, we develop a Perfect Bayesian Equilibrium (PBE) strategy for TAU in negotiations with no information about partner preferences. We analyze its theoretical properties showing that it renders TAU exactly complete, Pareto-optimal, and fair in the sense of a modified Egaliterian criterion for a subset of discrete negotiation scenarios. Moreover, we empirically compare TAU combined with the proposed strategy against AOP with its state-of-the-art strategies and show that it provides a higher expected advantage for all agents while achieving higher agreement rates, Pareto-optimality, fairness, and welfare on fourteen datasets with over 3800,000 negotiations.},
 	keywords = {workshop},
 	focus = {negotiation,multiagent},
 	author = {Yasser Mohammad},
@@ -2832,6 +2886,7 @@
 }
 
 @inproceedings{ninagawa2021baseline,
+	abstract = {We present agentKT (agentKiTsune), a finalist in the 2020 Automated Negotiation League (ANL) of the Automated Negotiating Agents Competition (ANAC). Specifically, we describe our agent’s elicitation and negotiation strategies, as well as our approach to learning the user’s and opponent’s utility functions. The primary purpose of this paper is to identify core subproblems inherent in automated negotiation—specifically, ANL—and to provide heuristic solutions to these subproblems that can serve as baselines in future runs of the competition. Indeed, the ANL organizers are planning to incorporate our code modules into an upcoming release of their platform for exactly this reason—so that future developers can benchmark their proposed solutions against a community standard. This paper is intended to accompany those code modules, by providing an English description of these baselines. We hope this paper will also serve to encourage more AAMAS researchers to participate in future renditions of ANAC by easing the barrier to entry, and by clarifying what progress in automated negotiation means, as something akin to increasing accuracy on a supervised learning task.},
 	keywords = {workshop},
 	focus = {negotiation,multiagent},
 	author = {Kotone Ninagawa and Yasser Mohammad and Amy Greenwald},
@@ -2908,6 +2963,7 @@
 }
 
 @inproceedings{nishida2015primordial,
+	abstract = {Synthetic evidential study (SES for short) is a novel technology-enhanced methodology for combining theatrical role play and group discussion to help people spin stories by bringing together partial thoughts and evidences. SES not only serves as a methodology for authoring stories and games but also exploits the framework of game framework to help people sustain in-depth learning. In this paper, we present the conceptual framework of SES, a computational platform that supports the SES workshops, and advanced technologies for increasing the utility of SES. The SES is currently under development. We discuss conceptual issues and technical details to delineate how much we can implement the idea with our technology and how much challenges are left for the future work.},
 	keywords = {workshop},
 	author = {Toyoaki Nishida and Atsushi Nakazawa and Yoshimasa Ohmoto and
 	          Christian Nitschke and Yasser F. O. Mohammad and Sutasinee
@@ -2925,6 +2981,7 @@
 }
 
 @inproceedings{mohammad2013humanlike,
+	abstract = {Humanoid robots have –by definition– some level of human-likeness in body form. According to previous research in HRI, this leads to a higher expectation of human-like behavior. Nevertheless, human-likeness is not an easy notion to define for motion even in a task as straight forward as realtime motion copying (the shadowing task) as this paper will try to argue. The main hypothesis of this paper is that subjective evaluation of robot’s motion’s human-likeness depends not only on the objective similarity between robot’s motion and human motion but also on the interaction context (e.g. whether or not the human have previously engaged in mutual or back imitation with the robot). Moreover, the paper proposes two features of motion similarity that affect subjective evaluation of humanlikeness and accuracy in the shadowing task. The paper reports a controlled user study involving 36 participants and 108 HRI sessions to support these claims.},
 	keywords = {workshop},
 	focus = {robotics},
 	author = {Yasser Mohammad and Toyoaki Nishida},
@@ -3125,6 +3182,7 @@
 }
 
 @inproceedings{mohammad2006interactiveperception,
+	abstract = {Detection of human’s intended behavior is one of the most important skills that a social robot should have in order to be acceptable as a part of the humans’ society, because humans are used to understand other humans' actions in a goal directed manner and they will expect the social robot to make the same. A breakthrough in this area can advance several research branches related to social intelligence such as learning by imitation, and mutual adaptation. To achieve this goal the robot needs to integrate all possible evidence of intention and neglect the unintended behavior, and a complete solution should use low level signal processing and high level reasoning. This work explores the low level signal processing part of the solution by proposing an interactive adaptive perception scheme that uses three important features of human behavior to amplify the signals originating from intended behavior with respect to signals originating from unintended behavior and other noise sources such as instrumental noise. This work follows the vision that intelligence is not only a function of a centralized sophisticated artificial brain, but can be presented in different forms in the entire robot including its perception and motion systems. A simple example of using the proposed scheme was implemented and the results of experimentation with it are also presented.},
 	keywords = {workshop},
 	author = {Yasser Mohammad and Toyoaki Nishida},
 	title = {Interactive Perception for Amplification of Intended Behavior in
@@ -3228,6 +3286,7 @@
 }
 
 @incollection{mohammad2010miningcausal,
+	file = {mohammad2010miningcausal.pdf},
 	abstract = {Time series are ubiquitous in all domains of human endeavor.
 	            They are generated, stored, and manipulated during any kind of
 	            activity. The goal of this chapter is to introduce a novel
@@ -3423,6 +3482,7 @@
 }
 
 @misc{mohammad2024dtctalk,
+	abstract = {Negotiation AI technologies can contribute to the autonomous orchestration of constituent elements in a digital twin and coordination between digital twins. A carbon neutrality use case will be covered.},
 	keywords = {industrialtalk},
 	author = {Yasser Mohammad},
 	title = {Digital Twin Autonomous Orchestration and Coordination},
@@ -3628,6 +3688,7 @@
 
 @patent{mohammad2023policypatent,
 	keywords = {patent},
+	focus = {negotiation},
 	author = {Yasser F. O. Mohammad},
 	title = {Policy Generation Apparatus, Control Method, and Non-Transitory
 	         Computer-Readable Storage Medium},
@@ -3711,6 +3772,7 @@
 % ------------------------------------------------------------
 
 @inproceedings{heracleous2018featureselection,
+	abstract = {Automatic recognition of human emotions is a relatively new field and is attracting significant attention in research and development areas because of the major contribution it could make to real applications. In the current study, feature selection for speech emotion recognition using deep neural networks (DNN) is experimentally investigated. The proposed method was evaluated on the state-of-the-art FAU Aibo children’s emotional corpus for the classification of five emotions, and it showed classification rate of 59.2 . In another experiment, DNN and ivectors were integrated for speech emotion recognition showing a 60.7 classification rate. These results are very promising showing the effectiveness of the proposed methods in speech emotion recognition. The two proposed methods based on deep learning (DL) were compared to a support vector machines (SVM) based method and they demonstrated superior performance.},
 	keywords = {other},
 	focus = {timeseries},
 	author = {Panikos Heracleous and Yasser Mohammad and Akio Yoneyama},
@@ -3722,6 +3784,7 @@
 }
 
 @inproceedings{mohammad2008mutualintention,
+	abstract = {The main theme of this research is trying to build a robot that can form and maintain mutual intention with humans. Mutual intention is defined as a state of the interaction in which a dynamic coherence of the internal states and believes toward the interaction is maintained between the interaction partners. The first step in this project was to explore the use of robot feedback for attenuation of noise signals on human hand motion. This led to the creation of the Interactive Perception system used later in a drawing system that proved to be more natural and effective than a traditional drawing system. The second step involved analyzing nonverbal interaction between a human and a miniature robot which led to interesting results regarding the consistency of gesture usage and evidence of human adaptation. The same study showed that motion cues can serve as an effective and natural feedback mode for non-humanoid robots. Currently my research project focuses in developing a humanoid that can learn nonverbal interaction structure by utilizing recorded human-human interaction data in the form of a hierarchy of dynamical systems, and then can adapt the learned architecture during actual interactions with humans by utilizing elements of the theory of simulation. This interaction learning architecture was tested on a synthetic agent simulation scenario and found effective in learning the underlying processes responsible for the nonverbal behavior of the agents. In the future this algorithm will be applied to human-robot interaction scenarios and its effectiveness will be evaluated.},
 	keywords = {other},
 	focus = {robotics},
 	author = {Yasser Mohammad},
@@ -3734,6 +3797,7 @@
 }
 
 @techreport{idsa2026dataspacesai,
+	abstract = {Two developments are reshaping how organizations work with data, and they are usually discussed separately. Data spaces give independent organizations a way to share data and data-based services under agreed rules, with each participant keeping control of their own assets. Artificial intelligence is being adopted across every sector, but its value depends on access to high-quality data with clear usage rights, reliable provenance and a sound basis for compliance. This paper connects the two, because each supplies what the other needs. In the AI era, the fundamental unit of exchange is progressively shifting from data to governed intelligence. The relationship runs in both directions. Data spaces give AI a governed, high-quality data foundation. Catalogues make data discoverable across organizational boundaries, federated identity mechanisms extend trust where it cannot otherwise be assumed, and machine-readable policies make usage rights explicit and enforceable. In return, AI gives data spaces the automation they need to operate and scale, by generating metadata, aligning vocabularies, interpreting policies and reducing the manual effort that has kept cross-organizational data sharing slow and costly. The frontier of this relationship is agentic participation. An AI agent can act through the same interfaces a human participant uses, faster and without interruption: finding data, negotiating terms and invoking services on an organization’s behalf. The central argument of this paper is that this can be made trustworthy without inventing new and untested machinery. An agent operates under a delegated identity that binds it to the legally accountable participant it acts for, so every action it takes remains attributable to a real organization and is governed by the same policies, credentials and audit trails that already secure human participation. This is a position paper, not a legal opinion or a full technical specification. It establishes a shared vocabulary for readers coming from either side of this convergence, sets out today’s AI challenges and how the building blocks of a data space address them, details the concrete value AI brings to operating a data space and grounds the discussion in pilots already underway. For policy makers, it shows why data spaces belong within the agenda for AI governance and innovation. For practitioners on either side, it shows where AI creates new requirements and where it removes effort. The technical and governance foundations largely exist and are being standardized; the work now is to bring them together.},
 	author = {Achatz, Reinhold and Arosa Otero, Daniel and Artman, Arian and
 	          Castellvi, Silvia and Dobashi, Masaru and Dong, Liu and Dreher,
 	          Felix and Fadrany, Roland graves and Gerd-Gemein, Olaf and Inanmis,

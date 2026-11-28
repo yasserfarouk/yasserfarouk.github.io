@@ -1,0 +1,289 @@
+# Public-facing patent content. Published entries: every statement traceable to the
+# published document named in `source` (see `trace`). Unpublished entries: restate the
+# bib title/note only; no details.
+
+mohammad2025taupatent:
+  short: "A negotiation protocol that forbids a party from repeating an earlier offer until it has issued all of its acceptable offers, and from then on requires it to keep repeating, so more of the outcome space is explored and negotiations can be shorter."
+  details: |
+    <p>In automated negotiation, AI agents exchange offers, counteroffers and acceptances on behalf of their users. This publication describes a negotiation protocol, and a system and method that enforce it, built around one rule about repeated offers.</p>
+    <p>A party may not repeat an offer it has already made during the negotiation unless a predetermined condition is met; the condition can include that the party has already issued all of the offers that are acceptable to it. Once the condition is satisfied, the party is required to keep repeating that offer until the negotiation ends. The system that runs the protocol:</p>
+    <ul>
+      <li>checks each received offer for validity, including whether it matches an earlier offer from the same party;</li>
+      <li>responds to a valid offer with an acceptance or a counteroffer;</li>
+      <li>generates a different offer when not every party accepts;</li>
+      <li>ends the negotiation without agreement once all parties are repeating offers.</li>
+    </ul>
+    <p>According to the publication, banning early repetition makes the parties explore more of the outcome space, which can improve the utility of the outcome for all parties. Once a party starts repeating, the others learn its priorities, which helps reduce uncertainty and can shorten the negotiation.</p>
+  figure: tau.svg
+  alt: "Flow diagram: a party makes new offers only, with repeats blocked, until all of its acceptable offers have been issued; it then must repeat its offer until the end. If every party is repeating, the negotiation ends without agreement."
+  public: published
+  source: "https://patents.google.com/patent/US20250054034A1/en (US publication, English); https://patents.google.com/patent/JP2025026374A/en (JP publication; independent claim 1 and abstract checked against the US text, Japanese with machine translation)"
+  trace:
+    - "Repeat ban unless a predetermined condition holds, then mandatory repetition until the end: abstract; US claim 1 (JP claim 1)"
+    - "Condition = all acceptable offers issued: US claim 2"
+    - "Validity check incl. matching a previous offer; accept or counteroffer: US claims 3-5"
+    - "New offer when not all parties accept: US claim 6"
+    - "Terminate without acceptance when all parties repeat: US claim 7"
+    - "Benefits (explores more outcome space, improves utility for all parties, reveals priorities, reduces uncertainty and length): US description, discussion of negotiation protocol 200 and methods 300/400"
+    - "Figure boxes (new offers only / all acceptable offers issued? / must repeat until end / all parties repeating -> end without agreement): claims 1, 2, 7"
+
+mohammad2022elicitationpatent:
+  short: "A negotiating agent that starts with an uncertain model of its user's preferences and, during the negotiation, asks the user a question only when the question's value of information exceeds the user's interruption threshold."
+  details: |
+    <p>An AI negotiator acts on a utility function (Ufun) that describes what its user prefers, and at the start of a negotiation this function may be uncertain. According to the publication, earlier approaches either query the user only about how valuable individual parameters are, or need extensive feedback that reduces usability in time-sensitive negotiations.</p>
+    <p>In this system the agent receives a user Ufun that contains uncertainty and generates offers from it. It decides whether more information from the user is needed. If so, it identifies a candidate query (for example, a comparison between two alternative outcomes), computes the query's value of information (VOI), and compares the VOI with an interruption threshold:</p>
+    <ul>
+      <li>if the VOI is above the threshold, the query is sent to the user and the answer is used to update the user's Ufun;</li>
+      <li>otherwise, the generated offer is sent to the opponent without disturbing the user.</li>
+    </ul>
+    <p>The interruption threshold reflects how much the user tolerates interruptions and can change during the negotiation, for example when the user sets a new value. The agent may also estimate the opponent's Ufun from the opponent's offers and take it into account when generating offers. In a variant, the threshold sets how many queries may be asked, and the set of queries to send is chosen from their VOI values and the threshold. According to the publication, this gives greater flexibility and shorter training time than other approaches.</p>
+  figure: elicitation.svg
+  alt: "Loop diagram: an agent with an uncertain user utility function generates an offer, scores a candidate query by its value of information, and either asks the user (VOI above the interruption threshold) and updates the utility function, or sends the offer to the opponent."
+  public: published
+  source: "https://patents.google.com/patent/US20220366483A1/en (US publication, English)"
+  trace:
+    - "Uncertain user Ufun, offer generation, decide whether to request info, identify query, compute VOI, compare with interruption threshold, send query if above: abstract; claim 1"
+    - "Send offer to opponent when VOI <= threshold: claim 2"
+    - "Update user Ufun from the user's answer: claim 3"
+    - "Opponent Ufun estimated from received offers: claim 4"
+    - "Threshold can change during negotiation / via user input: claims 5-6"
+    - "Threshold meaning (lower = more permissive to interruptions): description, system 200"
+    - "Comparison-type query example: description, query dataset 207"
+    - "Number of permitted queries from threshold, set of queries by VOI: independent claim (number of queries permitted)"
+    - "Flexibility and shorter training time: description, 'In comparison with other approaches, the system 200 ...'"
+    - "Problem (prior queries only ask how valuable a parameter is; extensive feedback reduces usability in time-sensitive negotiations): description, background"
+    - "Figure boxes (uncertain Ufun / generate offer / VOI vs threshold / ask user / send to opponent): claims 1-3"
+
+sengupta2022adaptivepatent:
+  short: "An autonomous negotiator that classifies the opponent from its offers against a set of known negotiators, picks the strategy trained (by deep reinforcement learning) for that negotiator, and derives its response by an inverse mapping of the strategy."
+  details: |
+    <p>Different opponents call for different negotiation strategies. This publication describes an adaptive autonomous negotiation method that keeps a set of known negotiators and a set of strategies in memory and switches between them while a negotiation is running.</p>
+    <p>When an offer arrives, the method:</p>
+    <ul>
+      <li>classifies the opponent with respect to the stored negotiators, based on the received offer;</li>
+      <li>selects the strategy linked to the identified negotiator, keeping the current strategy if the identified negotiator has not changed;</li>
+      <li>selects the response action by an inverse mapping of the selected strategy and transmits it.</li>
+    </ul>
+    <p>Each strategy can be trained with a deep reinforcement learning (DRL) algorithm against its corresponding negotiator. In a variant, several negotiators are identified at once, each strategy receives a weight, and the action is a weighted sum of the inverse mappings of the selected strategies. The method also records negotiation results: when the number of rejections reaches a threshold, it recommends adding a new strategy or a new negotiator, and a new negotiator can be received and a new strategy trained for it. According to the publication, all operations can run automatically without input from the user, and the optional monitoring steps help improve the system's results.</p>
+  figure: adaptive.svg
+  alt: "Pipeline diagram: an incoming offer goes to an opponent classifier that matches it to a known negotiator, which selects a DRL-trained strategy from a library; an inverse mapping turns the strategy into the response action."
+  public: published
+  source: "https://patents.google.com/patent/US20220108412A1/en (US publication, English); granted JP counterpart JP7552887B2 not used for wording"
+  trace:
+    - "Receive offer, identify negotiator from stored set, select strategy, action by inverse mapping, transmit: abstract; US claim 1"
+    - "Opponent classified with respect to known negotiators: description, method 200, operation 220"
+    - "Strategy linked to identified negotiator; kept if negotiator unchanged: description, operation 230; claim 3"
+    - "Action determined by inverse mapping of the strategy: description, operation 240"
+    - "DRL training per negotiator: claim 2"
+    - "Rejection-count threshold -> recommend new strategy/negotiator: claim 4; description, operations 260-295"
+    - "Receive new negotiator, train new strategy: claim 5"
+    - "Weighted summation over several strategies: independent claim (plurality of negotiators and weights)"
+    - "Runs without user input: description ('all operations are performed automatically without input from the user')"
+    - "Figure boxes (offer / classify opponent / strategy library / inverse mapping -> action): claim 1, operations 210-240"
+
+sengupta2024adaptationpatent:
+  short: "Keeps an automated negotiation agent effective when preferences change: it detects a change in a utility function, collects training samples by negotiating with a baseline strategy, and trains a new strategy model from those samples."
+  details: |
+    <p>An automated negotiation agent (the supporting agent) acts on a trained negotiation strategy model. This patent describes how the agent adapts when a utility function changes, either the opposing agent's or the agent's own.</p>
+    <ol>
+      <li><strong>Detect change.</strong> While the agent negotiates with its current (first) strategy model, the system detects a change in a utility function. For the opponent's utility function, it compares the opponent offers in a recent negotiation trace with those in an earlier trace. It can estimate how large the change is and adapt only when the change exceeds a threshold. Detection can run periodically.</li>
+      <li><strong>Collect samples.</strong> The agent switches to a baseline negotiation strategy model and negotiates with the opposing agent, generating training samples.</li>
+      <li><strong>Retrain.</strong> An initialized negotiation strategy model is trained on these samples, producing a second strategy model. The trained model is sent to the supporting agent, which is instructed to use it in automated negotiation.</li>
+    </ol>
+    <p>When retraining is triggered by an updated utility function of the agent itself, some embodiments reuse the weights of the bidirectional LSTM layer from the current model. According to the description, this reduces the number of trainable parameters and the time and data needed for training.</p>
+  figure: adaptation.svg
+  alt: "Three-step cycle: detect a change in a utility function from negotiation traces, generate training samples by negotiating with a baseline strategy model, and train a new strategy model that replaces the old one."
+  public: published
+  source: "https://patents.google.com/patent/US12086895B2/en (granted US patent, English); JP counterpart JP7697598B2 not used"
+  trace:
+    - "Detect utility-function change under first model; samples via baseline model; train initialized model -> second model: abstract; claim 1"
+    - "Opponent utility function; compare opponent offers in recent vs previous trace: claims 2-3"
+    - "Change value vs threshold: claim 4"
+    - "Periodic detection: claim 5"
+    - "Supporting agent's own utility function: claim 6"
+    - "Trained model sent to and used by the supporting agent (figure: 'model 2 replaces model 1'): description, training section 174"
+    - "Reuse of bidirectional LSTM weights reduces parameters, time and data: description ('the training section reuses the weights and biases of the bidirectional LSTM layer ...')"
+    - "Figure boxes (detect change / baseline-model negotiation -> samples / train new model): claim 1"
+
+mohammad2024nnselectionpatent:
+  short: "Trains neural networks only on traces of past negotiations with a specific counterpart, selects the best architecture through simulated negotiations, uses it to optimize offers to that counterpart, and switches networks mid-negotiation if accuracy is unsatisfactory."
+  details: |
+    <p>Knowing what a particular counterpart values helps a negotiation system make offers that are good for its user without damaging the relationship. This publication describes a system that builds that knowledge into neural networks trained for one target negotiating party.</p>
+    <ul>
+      <li><strong>Data:</strong> the system receives negotiation traces, which are the offers exchanged in previous negotiations with the target party.</li>
+      <li><strong>Training:</strong> it trains a neural architecture using only those traces. Architectures can be generated from parameters such as width and depth, and several can be trained.</li>
+      <li><strong>Selection:</strong> the best architecture is chosen from the candidates through simulated negotiations among them.</li>
+      <li><strong>Use:</strong> during a live negotiation, the trained network is used to optimize the offer made to the target party.</li>
+      <li><strong>Monitoring:</strong> the system checks during the negotiation whether the network's accuracy is satisfactory. If it is, the same network optimizes the next offer. If not, a different trained network is used, and an architecture that has already proved unsatisfactory is not selected again.</li>
+    </ul>
+    <p>According to the publication, targeting the networks to one counterpart is likely to improve value for the user in negotiations with that party, and avoiding architectures that have already failed improves the chance of a higher-value result.</p>
+  figure: nnselection.svg
+  alt: "Diagram: past negotiation traces with a target party train several neural architectures of different width and depth; simulated negotiations select the best one; it optimizes offers in the live negotiation, and is swapped for another network if its accuracy is unsatisfactory."
+  public: published
+  source: "https://patents.google.com/patent/US20240386262A1/en (US publication, English); JP counterpart JP2026516270A not used"
+  trace:
+    - "Receive traces of previous negotiations with target party; train using only these; optimize offer: abstract; claim 1"
+    - "Architecture from width/depth parameters: claim 2"
+    - "Multiple architectures; select optimal via simulated negotiations: claims 3-4"
+    - "Accuracy check during negotiation; same network if satisfactory, different one if not: claims 5-7"
+    - "Not reselecting an architecture already found unsatisfactory: description, method 200 ('By preventing selection of a previously used trained architecture ...')"
+    - "Improved value for the user with the target party; knowing counterpart criteria avoids damaging relationships: description"
+    - "Figure boxes (traces / train candidates / simulated selection / optimize offers / accuracy check -> swap): claims 1-7"
+
+mohammad2023policypatent:
+  short: "Plans offer sequences for several negotiations that run in parallel with different partners, using an acceptance model for each partner, so that a global utility, which measures the quality of all the negotiations together, is as large as possible."
+  details: |
+    <p>A main party may negotiate with several partner parties at once through multiple negotiators. This invention provides a policy generation apparatus that plans these concurrent negotiations so that the quality of the whole set of negotiations is taken into account.</p>
+    <p>For each of its negotiators, the main party obtains an acceptance model of the partner it faces. The models are prepared in advance from what the main party knows about each partner and are used to compute how likely each combination of outcomes is. The apparatus generates an offer policy, which is an offer sequence for each negotiator, so that the expected <em>global utility</em> is maximized. The global utility is a measure of the quality of all the concurrent negotiations taken together.</p>
+    <ul>
+      <li>The policy is initialized and then improved one negotiator at a time: the apparatus computes the marginal distribution of the probability-weighted global utility for that negotiator, then replaces its offer sequence with the one that maximizes the expected global utility.</li>
+      <li>This modification is repeated until the policy no longer changes.</li>
+    </ul>
+    <p>The description notes that the procedure is guaranteed to be correct for static acceptance models (partners whose acceptance does not change over time) and serves as a heuristic for general acceptance models. According to the publication, this makes it possible to negotiate with multiple parties in parallel while taking the quality of the whole set of negotiations into account.</p>
+  figure: policy.svg
+  alt: "Diagram: a policy generation apparatus uses one acceptance model per partner to produce an offer sequence for each of several parallel negotiators, iteratively improving each sequence to maximize a shared global utility."
+  public: published
+  source: "https://patents.google.com/patent/US20230289908A1/en (US publication of the same PCT family, English; all statements from this text); granted JP patent JP7473073B2 not used for wording"
+  trace:
+    - "Multiple main negotiators negotiating with multiple partner parties; offer sequence per negotiator; maximize global utility over the whole of the concurrent negotiations: abstract"
+    - "Acceptance model per negotiator; initialize and modify policy; marginal distribution of weighted global utility; replace sequence to maximize expected global utility: US claim 1"
+    - "Repeat until unchanged: US claim 2"
+    - "Acceptance models used to compute probability of occurrence of outcome sets: claim 1"
+    - "Acceptance models prepared in advance from knowledge about partner; static/general model definitions: description"
+    - "Correct for static acceptance models, heuristic for general ones: description ('This is guaranteed to be correct in the optimal offer sequence for static acceptance models ...')"
+    - "Benefit (negotiate in parallel taking whole quality into account): description, Advantageous Effects of Invention"
+    - "Figure boxes (acceptance models / policy generation apparatus / offer sequences per negotiator / partners / global utility): abstract; claim 1"
+
+mohammad2024linearufunpatent:
+  short: "Makes learned negotiation policies general across negotiation scenarios without discarding information: outcomes are projected into a vector whose components are contributions to utility, the policy works in that space, and its output is mapped back to concrete outcomes."
+  details: |
+    <p>Learned negotiating agents face a trade-off. Approaches that work on raw outcomes use all of the information in an offer but are tied to a single negotiation domain or scenario. Approaches that project offers onto a relative utility value are general but lose most of the information about the issues in the opponent's offer. This publication aims to achieve both generality and information use.</p>
+    <p>The method obtains outcomes for one or more negotiation policies and uses a <strong>projector</strong> to map them into a multidimensional vector, where each component represents a contribution to utility. Aggregating or combining the components (linearly or non-linearly) gives the utility function. A <strong>generator</strong> then produces outcomes with reference to this vector: the policy generates projected outcomes, which are inverse-projected back into concrete outcomes.</p>
+    <ul>
+      <li>To match the dimensionality a trained policy expects, the vector can be expanded, for example by decomposing the issue with the highest weight.</li>
+      <li>It can also be reduced, for example by combining issues with lower weights or by projecting the issues.</li>
+      <li>The projector and the negotiation policies can be trained together.</li>
+    </ul>
+    <p>According to the publication, the approach is as general as projection onto utility space while using almost all of the information that raw outcomes provide.</p>
+  figure: linearufun.svg
+  alt: "Diagram: concrete outcomes pass through a projector into a vector of per-component utility contributions; a negotiation policy acts in that space; an inverse projection turns the policy's projected outcome back into a concrete offer."
+  public: published
+  source: "https://patents.google.com/patent/WO2026083472A1/en (PCT publication, English)"
+  trace:
+    - "Problem (NPL1 relative utility projection loses issue information; NPL2 raw outcomes too specific); objective generality + information utilization: description, background"
+    - "Obtain outcomes, projector -> multidimensional vector of utility contributions, generator: abstract; claim 1"
+    - "Projected outcomes from policies, inverse projection: claim 2"
+    - "Increase dimensionality by decomposing highest-weight issue: claims 3-4"
+    - "Decrease by combining lower-weight issues or projecting issues: claims 5-7"
+    - "Trained policies; train projector and policies simultaneously: claims 8-9"
+    - "Components combined linearly or non-linearly form the utility function (generalized linear aggregated utility): description, Fig. 5"
+    - "As general as utility-space projection, almost all raw-outcome information: description, advantageous effects (Fig. 15)"
+    - "Figure boxes (outcomes / projector / utility-contribution vector / policy / inverse projection): claims 1-2"
+
+mohammad2024dynamiccontextpatent:
+  short: "Generates training sets for negotiating agents: scenarios and strategies are described by intrinsic and performance features, scenarios are clustered into contexts, strategies are trained per cluster, and new scenarios that all current strategies handle poorly drive further strategies."
+  details: |
+    <p>Training automated negotiation agents requires a suitable set of negotiation scenarios (contexts) and strategies, and existing methods make such a set hard to prepare. This publication describes methods that generate both.</p>
+    <p>Each scenario is described by two kinds of features. <strong>Performance features</strong> measure how a set of strategies does in the scenario, for example the score of each strategy. <strong>Intrinsic features</strong> are observable, scenario-specific properties, for example ones that may affect the opponent's behavior.</p>
+    <ul>
+      <li><strong>Scenario generation:</strong> performance features are projected into intrinsic features (for example with a learned projector), and new scenarios are generated from the result of this projection.</li>
+      <li><strong>Strategy generation:</strong> scenarios are clustered by their intrinsic and performance features, and strategies are trained for each cluster. A projector from intrinsic to performance features can be trained, with a check of whether its accuracy reaches a predefined threshold, and strategies can be generated so as to reduce the mismatch between the two feature types.</li>
+      <li><strong>Covering weak spots:</strong> the method generates scenarios on which all current strategies perform poorly and trains new strategies for them. These scenarios are clustered into contexts, and a context classifier is trained to recognize the contexts.</li>
+    </ul>
+    <p>The description notes that most automated-negotiation research assumes a fixed utility function with no context, which is rarely true in practice.</p>
+  figure: dynamiccontext.svg
+  alt: "Cycle diagram: negotiation scenarios described by intrinsic and performance features are clustered; a strategy is trained per cluster; new scenarios on which all strategies perform poorly are generated, grouped into contexts and used to train new strategies and a context classifier."
+  public: published
+  source: "https://patents.google.com/patent/WO2026083473A1/en (PCT publication, English)"
+  trace:
+    - "Problem (hard to prepare scenario/strategy sets for training): description, background"
+    - "Performance features -> projected into intrinsic features -> generate scenarios: abstract; claim 1"
+    - "Definitions (performance = e.g. score of each strategy; intrinsic = observable scenario-specific feature, may affect opponent behavior; PI projector): description, steps S11-S12"
+    - "Cluster scenarios on intrinsic + performance features; generate strategies per cluster: claims 2, 5-6"
+    - "Projector intrinsic->performance, check whether accuracy reaches threshold: claim 7; generate strategies to reduce mismatch: claim 8"
+    - "Generate low-performance scenarios for all strategies; train new strategies: claim 3"
+    - "Cluster into contexts; train context classifier: claim 4"
+    - "Fixed-utility/no-context assumption in prior research: description, advantageous effects"
+    - "Figure boxes (scenarios with features / clustering / strategy per cluster / hard scenarios -> contexts + classifier): claims 2-4"
+
+mohammad2021learningdatapatent:
+  short: "Generates extra training data for neural-network activity recognition from sensor time series by changing values and time intervals, adding distortion and adding noise, and describes a recognizer that combines CNN pipelines of different depths."
+  details: |
+    <p>Recognizing a person's activity from wearable-sensor signals with a convolutional neural network (CNN) requires a lot of training data. According to the publication, deep CNNs are also less accurate for short, non-periodic movements, such as lifting a cup, and must be fully retrained to use a new sensor.</p>
+    <p>The patented generator creates additional training data from collected time-series data, for example accelerometer samples. It has four transformations. For value change, interval change and distortion, whether to apply them to a series can be decided at random:</p>
+    <ul>
+      <li><strong>value change:</strong> multiply the whole series by one factor and each value by its own factor, with the factors drawn from distributions;</li>
+      <li><strong>interval change:</strong> change the time interval between samples, both across the whole series and separately for each segment;</li>
+      <li><strong>distortion:</strong> replace selected samples (from the second one on) with the value of the preceding sample;</li>
+      <li><strong>noise:</strong> add noise, for example white noise.</li>
+    </ul>
+    <p>A judgment device whose neural network is trained on this data is also claimed. In the described embodiment, the device splits the input into windows and converts each window in more than one way, for example raw samples and a discrete Fourier transform. Each converted signal is fed to several pipelines of convolution-and-pooling blocks of different depths, so that both a deeper and a shallower CNN contribute to the decision.</p>
+  figure: learningdata.svg
+  alt: "Diagram: a collected sensor time series passes through four transformations (value change, interval change, distortion, noise; the first three applied at random) to produce augmented training data that trains a recognizer made of deep and shallow CNN pipelines."
+  public: published
+  source: "https://patents.google.com/patent/JP6838259B2/en (granted JP patent; Japanese, English machine translation on Google Patents, translated here)"
+  trace:
+    - "Generator with value change, interval change, distortion, noise; distortion = copy previous value for selected samples from the 2nd on: claim 1"
+    - "Random decision whether to apply value change, interval change, distortion: claims 2-4; white noise: description (noise addition unit)"
+    - "Value change via a common multiplier and per-value multipliers drawn from distributions: claim 5"
+    - "Interval change over the whole series and per segment, from distributions: claim 6"
+    - "Judgment device trained with the generated data: claim 7"
+    - "Problem (much training data needed; deep CNN poor on short non-periodic actions such as lifting a cup; retraining for new sensors): description, background"
+    - "Windowing, conversion units (raw / DFT), pipelines of conv+pooling blocks with different depths: description, FIGs. 1-3"
+    - "Figure boxes (time series / four transformations / augmented data / deep and shallow CNN pipelines): claims 1, 7; description FIGs. 1-2"
+
+mohammad2020nnregulatorpatent:
+  short: "Shrinks a neural network so it can run on low-power devices: it scores each neuron's importance and computation cost, picks the subset of neurons with the best combined score, and removes all neurons not needed to compute that subset."
+  details: |
+    <p>Accurate neural networks often need very many neurons. The resulting processing load makes them hard to run on devices with little processing power, such as portable devices. This patent describes an adjustment device that converts a first neural network into a smaller second network.</p>
+    <ol>
+      <li><strong>Importance:</strong> compute a first value for each neuron that indicates its importance. The value can grow with the importance of the neuron's child neurons.</li>
+      <li><strong>Cost:</strong> compute a second value for each neuron that indicates its computation cost.</li>
+      <li><strong>Subset selection:</strong> for candidate sets of a predetermined number of neurons, compute an evaluation value that rises with the neurons' importance and falls with their cost, and select a set, for example the one with the highest evaluation value.</li>
+      <li><strong>Pruning:</strong> keep the selected neurons and the neurons they need in order to compute their outputs, and delete all other neurons from the network.</li>
+    </ol>
+    <p>The result is a second neural network adjusted so that it can run on devices with low processing capacity. The publication's background example is recognizing a person's activity from wearable-sensor signals.</p>
+  figure: nnregulator.svg
+  alt: "Diagram: each neuron of an original network is scored for importance and computation cost; the subset of neurons with the best evaluation value is selected; the neurons it depends on are kept and the rest are removed, giving a smaller network for low-power devices."
+  public: published
+  source: "https://patents.google.com/patent/JP6754343B2/en (granted JP patent; Japanese, English machine translation on Google Patents, translated here)"
+  trace:
+    - "Importance value, cost value, evaluation of neuron sets, select set, keep set plus required neurons, delete others -> second network: claim 1"
+    - "Evaluation rises with importance, falls with cost: claim 2"
+    - "Select maximum evaluation: claim 3"
+    - "Importance grows with importance of child neurons: claims 4-5"
+    - "Problem/objective (many neurons -> high load; run on low-power e.g. portable devices): description, background and summary"
+    - "Activity-recognition background example (sensor worn by a person): description, background (cites US 9,278,255)"
+    - "Figure boxes (original network / importance + cost scores / best subset / keep dependencies, prune rest / small network): claims 1-3"
+
+mohammad2025matchingpatent:
+  short: "An information marketplace in which each data asset has several disclosure levels that change with the user's request and rights, converging on the right level for each deal."
+  details: ""
+  figure: matching.svg
+  alt: "Conceptual sketch: a data asset offered at several disclosure levels in an information marketplace, with the level set for each deal."
+  public: unpublished
+  source: "Not yet published (PCT/JP2025/031476, filed 2025-09-05). Text restates the existing site summary only."
+
+mohammad2026visualizationpatent:
+  short: "A method for visualizing automated negotiation processes to make them easier to use, and a human-machine interface for negotiation support based on that visualization."
+  details: ""
+  figure: visualization.svg
+  alt: "Conceptual sketch: an automated negotiation process shown as a visualization that a person uses through a negotiation-support interface."
+  public: unpublished
+  source: "Not yet published (PCT/JP2026/000483, filed 2026-01-09). Text restates the existing title and site summary only."
+
+mohammad2026llmnegotiationpatent:
+  short: "A flexible-yet-structured method for negotiation between LLMs, or between an LLM and a human."
+  details: ""
+  figure: llmnegotiation.svg
+  alt: "Conceptual sketch: an LLM negotiating with another LLM or with a human."
+  public: unpublished
+  source: "Not yet published (JP 2026-010121, filed 2026-01-23). Text restates the title only."
+
+ando2025devicepatent:
+  short: "Automated negotiation that takes environmental load into account."
+  details: ""
+  figure: device.svg
+  alt: "Conceptual sketch: automated negotiation that takes environmental load into account."
+  public: unpublished
+  source: "No publication located (JP 2024-066148; US 19/095,084). Text restates the existing site summary only."
