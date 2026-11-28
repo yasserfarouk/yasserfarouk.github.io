@@ -5,7 +5,7 @@ sitemap: true
 permalink: /tutorials/
 ---
 
-<h1>Tutorials</h1>
+## Tutorials
 
 {% assign sorted_tutorials = site.tutorials | sort: "date" | reverse %}
 {% for tutorial in sorted_tutorials %}

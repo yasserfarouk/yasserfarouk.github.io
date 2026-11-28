@@ -5,15 +5,8 @@ sitemap: false
 permalink: /patents/
 ---
 
-<style>
-.jumbotron{
-    padding:3%;
-    padding-bottom:10px;
-    padding-top:10px;
-    margin-top:10px;
-    margin-bottom:30px;
-}
-</style>
+## Patents
+
 My patent work is mostly filed jointly with NEC Corporation and covers automated negotiation protocols and strategies, LLM-based negotiation, training general negotiating agents, negotiation visualization, data-marketplace matching, neural architecture selection, preference elicitation, and (from my time at KDDI Research) activity recognition and neural network compression. Percentages in parentheses indicate my share of inventorship where noted.
 
 Each entry links to the public record of every filing (Google Patents). Statuses checked on 2026-11-19 against the public records.
