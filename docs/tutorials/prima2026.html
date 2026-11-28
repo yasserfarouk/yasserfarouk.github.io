@@ -117,9 +117,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="post-content">
     <ul>
   <li><strong>Venue</strong>: 27th International Conference on Principles and Practice of Multi-Agent Systems (<a href="https://www.prima2026.org" target="\_blank">PRIMA 2026</a>), Kumamoto, Japan.</li>
-  <li><strong>Date</strong>: December 14, 2026 (2:00PM to 5:00PM JST)</li>
+  <li><strong>Date</strong>: December 15, 2026, 1:40 PM – 5:00 PM JST (see the <a href="#schedule">schedule</a> below)</li>
   <li><strong>Presenter</strong>: <a href="https://yasserfarouk.github.io" target="\_blank">Yasser Mohammad</a>, <a href="https://www.nec.com" target="\_blank">NEC Corporation</a> / <a href="https://www.aun.edu.eg/main/" target="\_blank">Assiut University</a>.</li>
-  <li><strong>Duration</strong>: Half-day (approx. 210 min of content plus a 30 min break).</li>
+  <li><strong>Duration</strong>: Half-day (180 min of content in two sessions, with a 20 min coffee break).</li>
   <li><strong>Level</strong>: Beginner / introductory.</li>
   <li><strong>Contact</strong>: <a href="mailto:y.mohammad@nec.com" target="\_blank">y.mohammad@nec.com</a>.</li>
   <li><strong>Materials</strong>: Annotated slides, runnable notebooks, and pointers to datasets and models will be released on a public GitHub repository and linked from this page before the conference, as in past tutorials. The hands-on component builds on the open-source <a href="https://github.com/yasserfarouk/negmas" target="\_blank">NegMAS</a> platform and the <code class="language-plaintext highlighter-rouge">negmas-llm</code> library.</li>
@@ -158,44 +158,85 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <hr />
 
+<h2 id="schedule">Schedule</h2>
+
+<p>December 15, 2026 (all times JST):</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Time</th>
+      <th>Session</th>
+      <th>Content</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1:40 PM – 3:35 PM</td>
+      <td>Tutorial (Session 1)</td>
+      <td>Parts 1–3: foundations, the design space, and the landscape</td>
+    </tr>
+    <tr>
+      <td>3:35 PM – 3:55 PM</td>
+      <td>Coffee break</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>3:55 PM – 5:00 PM</td>
+      <td>Tutorial (Session 2)</td>
+      <td>Parts 4–5: hands-on with <code class="language-plaintext highlighter-rouge">negmas-llm</code>, open problems</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
 <h2 id="detailed-outline">Detailed Outline</h2>
 
-<p><em>Preferred length: half-day (approx. 210 min of content plus a 30 min break); NegMAS is used for hands-on illustration throughout. Per-topic minutes are given in parentheses.</em></p>
+<p><em>Half-day: 180 min of content in two sessions (115 + 65 min) around a 20 min coffee break; NegMAS is used for hands-on illustration throughout. Per-topic minutes are given in parentheses.</em></p>
+
+<h3 id="session-1-140-pm--335-pm">Session 1 (1:40 PM – 3:35 PM)</h3>
 
 <ul>
-  <li><strong>Part 1 — Foundations of Automated Negotiation (50).</strong>
+  <li><strong>Part 1 — Foundations of Automated Negotiation (45).</strong>
     <ul>
       <li><em>The negotiation problem</em> (15): protocols (the Alternating Offers Protocol and its multilateral extension SAOP), negotiation vs. auctions, reading a negotiation plot in NegMAS.</li>
       <li><em>Classic results</em> (10): the Nash bargaining problem, Rubinstein’s protocol, optimal offering, and the Nash, Kalai, and Kalai–Smorodinsky fairness solutions.</li>
       <li><em>Anatomy of an agent</em> (10): the BOA (bidding–opponent-modeling–acceptance) framework and where generation enters.</li>
-      <li><em>Deal rate is not enough</em> (15): why any single metric is gameable, and the multi-metric quality bundle (utility, Pareto/Nash optimality, fairness, exploitability, theory-of-mind, faithfulness).</li>
+      <li><em>Deal rate is not enough</em> (10): why any single metric is gameable, and the multi-metric quality bundle (utility, Pareto/Nash optimality, fairness, exploitability, theory-of-mind, faithfulness).</li>
     </ul>
   </li>
-  <li><strong>Part 2 — Generative AI as a Negotiator: a Design Space (30).</strong>
+  <li><strong>Part 2 — Generative AI as a Negotiator: a Design Space (25).</strong>
     <ul>
       <li><em>LLMs as agents</em> (10): prompting, personas, tool use, memory, reflection, opponent modeling.</li>
-      <li><em>Four ways to combine generation and strategy</em> (20), the spine of the tutorial: (1) <em>pure LLM negotiation</em> end-to-end with no strategic component; (2) <em>LLM as an input/output device</em> translating between language and structured offers for a strategy; (3) <em>LLM as a strategic negotiator</em> making bidding/acceptance decisions itself; and (4) <em>a strategic negotiator as a tool for an LLM</em>, exposed as a callable tool (e.g. via MCP). We contrast their fluency, controllability, optimality, and exploitability.</li>
+      <li><em>Four ways to combine generation and strategy</em> (15), the spine of the tutorial: (1) <em>pure LLM negotiation</em> end-to-end with no strategic component; (2) <em>LLM as an input/output device</em> translating between language and structured offers for a strategy; (3) <em>LLM as a strategic negotiator</em> making bidding/acceptance decisions itself; and (4) <em>a strategic negotiator as a tool for an LLM</em>, exposed as a callable tool (e.g. via MCP). We contrast their fluency, controllability, optimality, and exploitability.</li>
     </ul>
   </li>
-  <li><strong>Break (30).</strong></li>
-  <li><strong>Part 3 — The Landscape of Generative AI for Negotiation (55).</strong> A tour of recent advances.
+  <li><strong>Part 3 — The Landscape of Generative AI for Negotiation (45).</strong> A tour of recent advances.
     <ul>
-      <li><em>Can LLMs negotiate?</em> (15): competence and manipulability, and the buyer/seller role asymmetry.</li>
+      <li><em>Can LLMs negotiate?</em> (10): competence and manipulability, and the buyer/seller role asymmetry.</li>
       <li><em>Multi-agent and strategic reasoning</em> (15): game-theoretic evaluation, adversarial round-table negotiation, commons survival, repeated games, and the cultural evolution of cooperation.</li>
       <li><em>Diplomacy as a grand challenge</em> (10): CICERO and self-evolving agents.</li>
-      <li><em>Persuasion, coaching, and human–AI negotiation</em> (15): super-human persuasion, coaching, tool-integrated agents, fairness-driven strategies, human–AI tradeoffs, the theory-of-mind gap, and deployment.</li>
+      <li><em>Persuasion, coaching, and human–AI negotiation</em> (10): super-human persuasion, coaching, tool-integrated agents, fairness-driven strategies, human–AI tradeoffs, the theory-of-mind gap, and deployment.</li>
     </ul>
   </li>
-  <li><strong>Part 4 — Hands-on: Building Generative Negotiators with <code class="language-plaintext highlighter-rouge">negmas-llm</code> (45).</strong> A live demonstration (optional follow-along) on the open-source <code class="language-plaintext highlighter-rouge">negmas-llm</code> library, implementing the four modes of Part 2 on one supply-chain scenario as working code.
+</ul>
+
+<h3 id="coffee-break-335-pm--355-pm">Coffee break (3:35 PM – 3:55 PM)</h3>
+
+<h3 id="session-2-355-pm--500-pm">Session 2 (3:55 PM – 5:00 PM)</h3>
+
+<ul>
+  <li><strong>Part 4 — Hands-on: Building Generative Negotiators with <code class="language-plaintext highlighter-rouge">negmas-llm</code> (40).</strong> A live demonstration (optional follow-along) on the open-source <code class="language-plaintext highlighter-rouge">negmas-llm</code> library, implementing the four modes of Part 2 on one supply-chain scenario as working code.
     <ul>
       <li><em>Pure LLM and LLM-as-I/O</em> (15): an end-to-end LLM negotiator (mode 1), then the LLM used only to translate language to/from structured offers for a classical strategy (mode 2).</li>
       <li><em>LLM as strategist and negotiator-as-tool</em> (15): the LLM making bidding/acceptance decisions (mode 3), then delegating strategy to a classical negotiator exposed as a tool via MCP (mode 4).</li>
-      <li><em>Evaluation and exploitability</em> (15): scoring all four on the multi-metric bundle and probing robustness with persona-based attacks.</li>
+      <li><em>Evaluation and exploitability</em> (10): scoring all four on the multi-metric bundle and probing robustness with persona-based attacks.</li>
     </ul>
   </li>
-  <li><strong>Part 5 — Open Problems and Research Directions (30).</strong>
+  <li><strong>Part 5 — Open Problems and Research Directions (25).</strong>
     <ul>
-      <li><em>The frontier</em> (15): robustness/exploitability, the theory-of-mind gap, fairness-vs-agreement tradeoffs, and faithfulness/honesty.</li>
+      <li><em>The frontier</em> (10): robustness/exploitability, the theory-of-mind gap, fairness-vs-agreement tradeoffs, and faithfulness/honesty.</li>
       <li><em>Where the MAS community comes in</em> (10): agent-to-agent commerce and concurrent negotiation, real-world applications such as procurement, hybrid generative + game-theoretic scaffolding, protocol design, and benchmarks and competitions such as ANAC and SCML.</li>
       <li><em>Wrap-up</em> (5): summary and an invitation to get involved.</li>
     </ul>

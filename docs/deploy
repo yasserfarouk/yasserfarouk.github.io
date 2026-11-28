@@ -4,7 +4,10 @@ updatecv.sh
 msg=${1:-"deploying updates"}
 echo "Starting deployment to GitHub Pages"
 export JEKYLL_ENV=production
-bundle exec jekyll build
+export GEM_HOME=/Users/yasser/.gem/ruby/2.6.0 GEM_PATH=/Users/yasser/.gem/ruby/2.6.0
+export PATH=$GEM_HOME/bin:$PATH
+# System Ruby 2.6 bundler: Homebrew's Ruby 4 bundle on PATH breaks the 2.6 gems
+/usr/bin/bundle exec jekyll build
 rm -rf docs
 cp -rf _site docs
 touch docs/.nojekyll
