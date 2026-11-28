@@ -1,0 +1,672 @@
+{
+ "mohammad2015dataminingbook": {
+  "file": "mohammad2015dataminingbook.webp",
+  "caption": "Book roadmap: time-series analysis, autonomously social robots, social robotics",
+  "kind": "paper-figure"
+ },
+ "nishida2014conversational": {
+  "file": "nishida2014conversational.webp",
+  "caption": "Methodology of conversational informatics: theory, platform, measurement, analysis, application",
+  "kind": "paper-figure"
+ },
+ "mohammad2009phd": {
+  "file": "mohammad2009phd.webp",
+  "caption": "Overview of the dissertation: core research, applications and exploratory studies",
+  "kind": "paper-figure"
+ },
+ "mohammad2005anubis": {
+  "file": "mohammad2005anubis.webp",
+  "caption": "Concept: Anubis authenticates clients before granting access to network services",
+  "kind": "schematic"
+ },
+ "mohammad2015mimicking": {
+  "file": "mohammad2015mimicking.webp",
+  "caption": "Learning pipeline: discover, associate, generate controllers, accumulate interaction protocols",
+  "kind": "paper-figure"
+ },
+ "mohammad2015whyimitate": {
+  "file": "mohammad2015whyimitate.webp",
+  "caption": "NAO robot imitating a human-controlled agent shown on screen",
+  "kind": "paper-figure"
+ },
+ "mohammad2015shiftdensity": {
+  "file": "mohammad2015shiftdensity.webp",
+  "caption": "Shift-density based approximately recurring motif discovery pipeline",
+  "kind": "paper-figure"
+ },
+ "mohammad2013learningwhere": {
+  "file": "mohammad2013learningwhere.webp",
+  "caption": "iEICA stages: interaction babbling, structure learning, online adaptation",
+  "kind": "paper-figure"
+ },
+ "mohammad2012fluidjournal": {
+  "file": "mohammad2012fluidjournal.webp",
+  "caption": "Fluid imitation engine deciding what to imitate from demonstrations",
+  "kind": "paper-figure"
+ },
+ "mohammad2010physiological": {
+  "file": "mohammad2010physiological.webp",
+  "caption": "Experiment setup: participant guiding a Robovie robot",
+  "kind": "paper-figure"
+ },
+ "mohammad2010controllinggaze": {
+  "file": "mohammad2010controllinggaze.webp",
+  "caption": "Fixed-structure gaze controller built on the EICA architecture",
+  "kind": "paper-figure"
+ },
+ "mohammad2009constrainedmotif": {
+  "file": "mohammad2009constrainedmotif.webp",
+  "caption": "Discovered gestures and their associations with robot actions",
+  "kind": "paper-figure"
+ },
+ "mohammad2009combining": {
+  "file": "mohammad2009combining.webp",
+  "caption": "EICA components: processes, intentions, motor plans and action integrator",
+  "kind": "paper-figure"
+ },
+ "mohammad2009interactiveperception": {
+  "file": "mohammad2009interactiveperception.webp",
+  "caption": "Overall design of a social robot with an interactive perception filter",
+  "kind": "paper-figure"
+ },
+ "mohammad2008untrained": {
+  "file": "mohammad2008untrained.webp",
+  "caption": "Collaborative navigation setup with a miniature robot",
+  "kind": "paper-figure"
+ },
+ "nishida2006embodiedknowledge": {
+  "file": "nishida2006embodiedknowledge.webp",
+  "caption": "Listener and presenter robots exchanging conversation quanta",
+  "kind": "paper-figure"
+ },
+ "hussein2015variational": {
+  "file": "hussein2015variational.webp",
+  "caption": "Handwritten letters learned by VB-GMM compared with SAX-GMM and BIC-GMM",
+  "kind": "paper-figure"
+ },
+ "nishida2015synthetic": {
+  "file": "nishida2015synthetic.webp",
+  "caption": "Concept: group ideas, synthetic evidence and discussion augment collective thought",
+  "kind": "schematic"
+ },
+ "mohammad2015gmm": {
+  "file": "mohammad2015gmm.webp",
+  "caption": "Incremental GMM fitted over a demonstrated trajectory",
+  "kind": "paper-figure"
+ },
+ "mohammad2014lengthrange": {
+  "file": "mohammad2014lengthrange.webp",
+  "caption": "Concept: exact discovery of multiple motifs with different lengths",
+  "kind": "schematic"
+ },
+ "mohammad2014whyimitate": {
+  "file": "mohammad2014whyimitate.webp",
+  "caption": "Imitation experiment between a participant and NAO robot",
+  "kind": "paper-figure"
+ },
+ "lala2014jointactivity": {
+  "file": "lala2014jointactivity.webp",
+  "caption": "Players interacting in the virtual basketball environment",
+  "kind": "paper-figure"
+ },
+ "mohammad2014shadowing": {
+  "file": "mohammad2014shadowing.webp",
+  "caption": "NAO humanoid shadowing a human partner's arm motions",
+  "kind": "paper-figure"
+ },
+ "mohammad2014scaleinvariant": {
+  "file": "mohammad2014scaleinvariant.webp",
+  "caption": "Execution time versus series length for exact motif discovery algorithms",
+  "kind": "paper-figure"
+ },
+ "tatsumi2014laughter": {
+  "file": "tatsumi2014laughter.webp",
+  "caption": "Concept: detecting hidden laughter so an agent can respond",
+  "kind": "schematic"
+ },
+ "mohammad2014backmutual": {
+  "file": "mohammad2014backmutual.webp",
+  "caption": "Participant preferences across no, back and mutual imitation conditions",
+  "kind": "paper-figure"
+ },
+ "mohammad2014robustlfd": {
+  "file": "mohammad2014robustlfd.webp",
+  "caption": "Learned trajectories: SAXImitate versus SAX-GMM and GMM/GMR",
+  "kind": "paper-figure"
+ },
+ "mohammad2013sensorimotor": {
+  "file": "mohammad2013sensorimotor.webp",
+  "caption": "Concept learner architecture with memories, change detection and motif discovery",
+  "kind": "paper-figure"
+ },
+ "mohammad2013correspondence": {
+  "file": "mohammad2013correspondence.webp",
+  "caption": "Mappings between demonstrator and learner states for gesture imitation",
+  "kind": "paper-figure"
+ },
+ "mohammad2013armd": {
+  "file": "mohammad2013armd.webp",
+  "caption": "Mean distance as a function of shift used for motif localization",
+  "kind": "paper-figure"
+ },
+ "mohammad2013armpose": {
+  "file": "mohammad2013armpose.webp",
+  "caption": "Arm pose copying: offline symbolic and online numerical steps",
+  "kind": "paper-figure"
+ },
+ "lala2013gesture": {
+  "file": "lala2013gesture.webp",
+  "caption": "Gesture discovery: time-series PCA, change points, motif extraction",
+  "kind": "paper-figure"
+ },
+ "mohammad2012basichuman": {
+  "file": "mohammad2012basichuman.webp",
+  "caption": "Example activity session and its projected time series",
+  "kind": "paper-figure"
+ },
+ "mohammad2012selfinitiated": {
+  "file": "mohammad2012selfinitiated.webp",
+  "caption": "Self-initiated imitation system with sensors and localization",
+  "kind": "paper-figure"
+ },
+ "mohammad2012cpmd": {
+  "file": "mohammad2012cpmd.webp",
+  "caption": "Structure of the CPMD Matlab toolbox",
+  "kind": "paper-figure"
+ },
+ "mohammad2012commonsensorimotor": {
+  "file": "mohammad2012commonsensorimotor.webp",
+  "caption": "Simplified self-initiation engine linking demonstrator and imitator",
+  "kind": "paper-figure"
+ },
+ "mohammad2012gstex": {
+  "file": "mohammad2012gstex.webp",
+  "caption": "Covered fraction of true motifs for G-SteX variants and MCFull",
+  "kind": "paper-figure"
+ },
+ "mohammad2011causalchange": {
+  "file": "mohammad2011causalchange.webp",
+  "caption": "Original causal model versus graphs recovered by different methods",
+  "kind": "paper-figure"
+ },
+ "mohammad2011ssacomparison": {
+  "file": "mohammad2011ssacomparison.webp",
+  "caption": "Example input time series and outputs of change point algorithms",
+  "kind": "paper-figure"
+ },
+ "mohammad2010incremental": {
+  "file": "mohammad2010incremental.webp",
+  "caption": "Gesture-based guided navigation experiment with WOZ operator",
+  "kind": "paper-figure"
+ },
+ "mohammad2010augmentedbayes": {
+  "file": "mohammad2010augmentedbayes.webp",
+  "caption": "Learning system: discovery, association, controller generation, accumulation",
+  "kind": "paper-figure"
+ },
+ "mohammad2010threelayers": {
+  "file": "mohammad2010threelayers.webp",
+  "caption": "Interaction protocol as a hierarchy of interconnected dynamical systems",
+  "kind": "paper-figure"
+ },
+ "mohammad2010downupdown": {
+  "file": "mohammad2010downupdown.webp",
+  "caption": "Three information flow paths during down-up-down behavior generation",
+  "kind": "paper-figure"
+ },
+ "mohammad2009simultaneous": {
+  "file": "mohammad2009simultaneous.webp",
+  "caption": "Watch, learn, act: unsupervised learning of gestures and actions",
+  "kind": "paper-figure"
+ },
+ "mohammad2009rsst": {
+  "file": "mohammad2009rsst.webp",
+  "caption": "SST versus RSST change scores on signals with and without background",
+  "kind": "paper-figure"
+ },
+ "mohammad2009naturalness": {
+  "file": "mohammad2009naturalness.webp",
+  "caption": "Physiological signal processing pipeline for the naturalness metric",
+  "kind": "paper-figure"
+ },
+ "mohammad2009changepoint": {
+  "file": "mohammad2009changepoint.webp",
+  "caption": "Respiration signals with SST and RSST outputs in listening situations",
+  "kind": "paper-figure"
+ },
+ "mohammad2008h3r": {
+  "file": "mohammad2008h3r.webp",
+  "caption": "Data acquisition system of the H3R explanation corpus",
+  "kind": "paper-figure"
+ },
+ "mohammad2008dmss": {
+  "file": "mohammad2008dmss.webp",
+  "caption": "Speedup of the proposed motif discovery versus time-series length",
+  "kind": "paper-figure"
+ },
+ "mohammad2008adaptation": {
+  "file": "mohammad2008adaptation.webp",
+  "caption": "Collaborative navigation setup: operators, gestures and robot feedback",
+  "kind": "paper-figure"
+ },
+ "mohammad2008gettingfeedback": {
+  "file": "mohammad2008gettingfeedback.webp",
+  "caption": "Evolution of robot intentions when giving feedback",
+  "kind": "paper-figure"
+ },
+ "mohammad2008reactivegaze": {
+  "file": "mohammad2008reactivegaze.webp",
+  "caption": "Robot achieving mutual attention and mutual gaze with a human",
+  "kind": "paper-figure"
+ },
+ "mohammad2008crossplatform": {
+  "file": "mohammad2008crossplatform.webp",
+  "caption": "Class structure of the cross-platform EICA architecture",
+  "kind": "paper-figure"
+ },
+ "mohammad2008twolayers": {
+  "file": "mohammad2008twolayers.webp",
+  "caption": "Two-layer action integration with attention focusing",
+  "kind": "paper-figure"
+ },
+ "mohammad2008naturallistening": {
+  "file": "mohammad2008naturallistening.webp",
+  "caption": "Simulated versus human gaze statistics during listening",
+  "kind": "paper-figure"
+ },
+ "mohammad2007talkback": {
+  "file": "mohammad2007talkback.webp",
+  "caption": "Human and robot knowledge combine into complete knowledge",
+  "kind": "paper-figure"
+ },
+ "mohammad2007intention": {
+  "file": "mohammad2007intention.webp",
+  "caption": "Interactive perception module and its signals",
+  "kind": "paper-figure"
+ },
+ "mohammad2007naturaldraw": {
+  "file": "mohammad2007naturaldraw.webp",
+  "caption": "Drawings before and after NaturalDraw interactive perception",
+  "kind": "paper-figure"
+ },
+ "mohammad2007embodiment": {
+  "file": "mohammad2007embodiment.webp",
+  "caption": "Robot processes for embodying knowledge in interaction",
+  "kind": "paper-figure"
+ },
+ "mohammad2003kerberos": {
+  "file": "mohammad2003kerberos.webp",
+  "caption": "Kerberos message flow between client, AS, TGS and server",
+  "kind": "paper-figure"
+ },
+ "mohammad2015cultural": {
+  "file": "mohammad2015cultural.webp",
+  "caption": "Concept: Japanese and Egyptian participants imitating NAO, then rating it",
+  "kind": "schematic"
+ },
+ "nishida2015primordial": {
+  "file": "nishida2015primordial.webp",
+  "caption": "Synthetic evidential study session cycle",
+  "kind": "paper-figure"
+ },
+ "mohammad2013humanlike": {
+  "file": "mohammad2013humanlike.webp",
+  "caption": "Correlations between motion measures and perceived human-likeness",
+  "kind": "paper-figure"
+ },
+ "mohammad2010unsupervisedhri": {
+  "file": "mohammad2010unsupervisedhri.webp",
+  "caption": "LiEICA architecture learned through interaction structure learning",
+  "kind": "paper-figure"
+ },
+ "mohammad2010gazedevelopment": {
+  "file": "mohammad2010gazedevelopment.webp",
+  "caption": "Explanation scenario with an instructor and listener wearing sensors",
+  "kind": "paper-figure"
+ },
+ "mohammad2008towardlearning": {
+  "file": "mohammad2008towardlearning.webp",
+  "caption": "Concept: robots learning interactive behavior from real-world interaction",
+  "kind": "schematic"
+ },
+ "mohammad2008nonverbal": {
+  "file": "mohammad2008nonverbal.webp",
+  "caption": "Simplified architecture for learning nonverbal interactive behavior",
+  "kind": "paper-figure"
+ },
+ "mohammad2008aal": {
+  "file": "mohammad2008aal.webp",
+  "caption": "Robot supporting well-being in ambient assisted living",
+  "kind": "paper-figure"
+ },
+ "mohammad2007hriintention": {
+  "file": "mohammad2007hriintention.webp",
+  "caption": "Intention as a changing distribution over possible outcomes",
+  "kind": "paper-figure"
+ },
+ "mohammad2007eica": {
+  "file": "mohammad2007eica.webp",
+  "caption": "EICA architecture: processes, intentions and action integrator",
+  "kind": "paper-figure"
+ },
+ "mohammad2006interactiveperception": {
+  "file": "mohammad2006interactiveperception.webp",
+  "caption": "Active perception block diagram",
+  "kind": "paper-figure"
+ },
+ "mohammad2010interactiondynamics": {
+  "file": "mohammad2010interactiondynamics.webp",
+  "caption": "Interaction model linking situation, affect and behavior of two agents",
+  "kind": "paper-figure"
+ },
+ "mohammad2010miningcausal": {
+  "file": "mohammad2010miningcausal.webp",
+  "caption": "Algorithm: from signals to events to causal relations",
+  "kind": "paper-figure"
+ },
+ "mohammad2009hierarchy": {
+  "file": "mohammad2009hierarchy.webp",
+  "caption": "Behavioral error versus noise for learned interaction structure",
+  "kind": "paper-figure"
+ },
+ "mohammad2008mutualintention": {
+  "file": "mohammad2008mutualintention.webp",
+  "caption": "Concept: research steps toward human-robot mutual intention",
+  "kind": "schematic"
+ },
+ "mohammad2026tau": {
+  "file": "mohammad2026tau.webp",
+  "caption": "Agent advantage under TAU versus AOP across negotiation strategies",
+  "kind": "paper-figure"
+ },
+ "aydogan2026anac2025": {
+  "file": "aydogan2026anac2025.webp",
+  "caption": "ANAC 2025: ANL center-edge negotiations and SCML OneShot/Standard tracks",
+  "kind": "schematic"
+ },
+ "mohammad2025generativeai": {
+  "file": "mohammad2025generativeai.webp",
+  "caption": "Generative AI combined with automated negotiation agents",
+  "kind": "schematic"
+ },
+ "petch2025hflgan": {
+  "file": "petch2025hflgan.webp",
+  "caption": "HFL-GAN: hierarchical federated learning with multi-generator GANs at edge servers",
+  "kind": "paper-figure"
+ },
+ "hamdi2023octopamine": {
+  "file": "hamdi2023octopamine.webp",
+  "caption": "RNAi targeting a spider-mite octopamine receptor for pest control",
+  "kind": "schematic"
+ },
+ "mohammad2023optimaltime": {
+  "file": "mohammad2023optimaltime.webp",
+  "caption": "Hierarchy of acceptance models studied for optimal time-based offering",
+  "kind": "paper-figure"
+ },
+ "mohammad2021concurrentlocal": {
+  "file": "mohammad2021concurrentlocal.webp",
+  "caption": "A center agent negotiating concurrently with four edge agents",
+  "kind": "paper-figure"
+ },
+ "mohammad2020scmljournal": {
+  "file": "mohammad2020scmljournal.webp",
+  "caption": "Role of negotiation among SCML factory agents and the organizing committee",
+  "kind": "paper-figure"
+ },
+ "mohammad2019selecting": {
+  "file": "mohammad2019selecting.webp",
+  "caption": "Proposed switching method for orientation-insensitive feature selection",
+  "kind": "paper-figure"
+ },
+ "mohammad2018primitive": {
+  "file": "mohammad2018primitive.webp",
+  "caption": "Deep multi-pipeline architecture for primitive activity recognition",
+  "kind": "paper-figure"
+ },
+ "mohammad2016exactmulti": {
+  "file": "mohammad2016exactmulti.webp",
+  "caption": "Two occurrences of an approximately recurrent motif in a time series",
+  "kind": "paper-figure"
+ },
+ "ashraf2022gemminer": {
+  "file": "ashraf2022gemminer.webp",
+  "caption": "Text mining literature to support genome-scale metabolic models",
+  "kind": "schematic"
+ },
+ "gadelrab2020face": {
+  "file": "gadelrab2020face.webp",
+  "caption": "Gabor features with kernel selection for face recognition from small datasets",
+  "kind": "schematic"
+ },
+ "mohammad2026forecasting": {
+  "file": "mohammad2026forecasting.webp",
+  "caption": "Pipeline: multimodal time-series forecasting, procurement planning, automated negotiation",
+  "kind": "paper-figure"
+ },
+ "mohammad2025adapting": {
+  "file": "mohammad2025adapting.webp",
+  "caption": "Adapting AOP negotiation strategies to the TAU protocol",
+  "kind": "paper-figure"
+ },
+ "ando2025delivery": {
+  "file": "ando2025delivery.webp",
+  "caption": "Simulated supplier-consumer negotiation over delivery dates with forecasting",
+  "kind": "paper-figure"
+ },
+ "mohammad2025protocol": {
+  "file": "mohammad2025protocol.webp",
+  "caption": "Research program: generalized bargaining protocols between AOP and TAU",
+  "kind": "paper-figure"
+ },
+ "aydogan2025anac2024": {
+  "file": "aydogan2025anac2024.webp",
+  "caption": "ANAC 2024: hidden reservation values in ANL, concurrent negotiations in SCML",
+  "kind": "schematic"
+ },
+ "mohammad2024generalist": {
+  "file": "mohammad2024generalist.webp",
+  "caption": "SCML-Std supply chain world with products and concurrent negotiations",
+  "kind": "paper-figure"
+ },
+ "mohammad2023evaluating": {
+  "file": "mohammad2023evaluating.webp",
+  "caption": "Game tree induced by a bilateral negotiation scenario",
+  "kind": "paper-figure"
+ },
+ "mohammad2023generalizedbargaining": {
+  "file": "mohammad2023generalizedbargaining.webp",
+  "caption": "Timing diagram of a bilateral generalized bargaining protocol",
+  "kind": "paper-figure"
+ },
+ "aydogan2022anac13": {
+  "file": "aydogan2022anac13.webp",
+  "caption": "SCML world: production graph and closed bilateral negotiations",
+  "kind": "paper-figure"
+ },
+ "mohammad2022concurrentglobal": {
+  "file": "mohammad2022concurrentglobal.webp",
+  "caption": "Concurrent negotiations sharing one global utility function",
+  "kind": "paper-figure"
+ },
+ "sengupta2022transfer": {
+  "file": "sengupta2022transfer.webp",
+  "caption": "Adaptive negotiating agent framework with transfer learning",
+  "kind": "paper-figure"
+ },
+ "heracleous2022gan": {
+  "file": "heracleous2022gan.webp",
+  "caption": "CycleGAN architecture used to generate emotional speech data",
+  "kind": "paper-figure"
+ },
+ "ahmed2022endtoend": {
+  "file": "ahmed2022endtoend.webp",
+  "caption": "Residual deep RL maps sensing and goal to robot velocity commands",
+  "kind": "schematic"
+ },
+ "sengupta2021autonomous": {
+  "file": "sengupta2021autonomous.webp",
+  "caption": "Negotiating agent framework with RL strategies and adaptive switching",
+  "kind": "paper-figure"
+ },
+ "heracleous2021pairwise": {
+  "file": "heracleous2021pairwise.webp",
+  "caption": "Combining multiple pairwise emotion classifiers",
+  "kind": "schematic"
+ },
+ "aydogan2020anac2019": {
+  "file": "aydogan2020anac2019.webp",
+  "caption": "ANAC 2019 preference-uncertainty challenge in the main league",
+  "kind": "paper-figure"
+ },
+ "heracleous2020multilingual": {
+  "file": "heracleous2020multilingual.webp",
+  "caption": "Integrating language and emotion features for multilingual emotion recognition",
+  "kind": "schematic"
+ },
+ "heracleous2020empirical": {
+  "file": "heracleous2020empirical.webp",
+  "caption": "Comparing speech feature sets with DNNs and late fusion",
+  "kind": "schematic"
+ },
+ "mohammad2020optimaldeterministic": {
+  "file": "mohammad2020optimaldeterministic.webp",
+  "caption": "Types of acceptance models studied in this work",
+  "kind": "paper-figure"
+ },
+ "mohammad2020negmas": {
+  "file": "mohammad2020negmas.webp",
+  "caption": "Main entities in NegMAS and their relationships",
+  "kind": "paper-figure"
+ },
+ "rayan2019multidimensional": {
+  "file": "rayan2019multidimensional.webp",
+  "caption": "Multidimensional permutation entropy guides constrained motif discovery",
+  "kind": "schematic"
+ },
+ "mohammad2019voi": {
+  "file": "mohammad2019voi.webp",
+  "caption": "Utility and elicitation time of elicitation algorithms versus outcomes",
+  "kind": "paper-figure"
+ },
+ "heracleous2019children": {
+  "file": "heracleous2019children.webp",
+  "caption": "Three-stage training: feature learning, feature selection, tree training",
+  "kind": "paper-figure"
+ },
+ "heracleous2019deepcnn": {
+  "file": "heracleous2019deepcnn.webp",
+  "caption": "Training process with deep feature extractor and feature selection",
+  "kind": "paper-figure"
+ },
+ "mohammad2019scmworld": {
+  "file": "mohammad2019scmworld.webp",
+  "caption": "Entities and their manager agents in the SCM world",
+  "kind": "paper-figure"
+ },
+ "viqueira2019empirical": {
+  "file": "viqueira2019empirical.webp",
+  "caption": "Prisoners' Dilemma and its better-response graph",
+  "kind": "paper-figure"
+ },
+ "heracleous2018ivectors": {
+  "file": "heracleous2018ivectors.webp",
+  "caption": "DET curves for fifty target languages: SVM, PLDA, CNN",
+  "kind": "paper-figure"
+ },
+ "heracleous2018farfield": {
+  "file": "heracleous2018farfield.webp",
+  "caption": "Producing noisy reverberant speech using real impulse responses",
+  "kind": "paper-figure"
+ },
+ "heracleous2018comparative": {
+  "file": "heracleous2018comparative.webp",
+  "caption": "Convolutional neural network architecture for language identification",
+  "kind": "paper-figure"
+ },
+ "heracleous2018crf": {
+  "file": "heracleous2018crf.webp",
+  "caption": "Structures of hidden Markov models and conditional random fields",
+  "kind": "paper-figure"
+ },
+ "mohammad2018fastvoi": {
+  "file": "mohammad2018fastvoi.webp",
+  "caption": "Elicitation time and utility of FastVOI versus baselines",
+  "kind": "paper-figure"
+ },
+ "mohammad2018deepfeature": {
+  "file": "mohammad2018deepfeature.webp",
+  "caption": "Feature learning, selection and classifier training for activity recognition",
+  "kind": "paper-figure"
+ },
+ "mohammad2018elicitation": {
+  "file": "mohammad2018elicitation.webp",
+  "caption": "Elicitor utility versus elicitation cost for seven algorithms",
+  "kind": "paper-figure"
+ },
+ "mohammad2017kitchen": {
+  "file": "mohammad2017kitchen.webp",
+  "caption": "F1 scores of deep features for left and right hands",
+  "kind": "paper-figure"
+ },
+ "hussein2017cold": {
+  "file": "hussein2017cold.webp",
+  "caption": "COLD ROS nodes and topics for continuous learning from demonstration",
+  "kind": "paper-figure"
+ },
+ "mohammad2016mc2": {
+  "file": "mohammad2016mc2.webp",
+  "caption": "Structure of the MC2 toolbox for change, causality and motif discovery",
+  "kind": "paper-figure"
+ },
+ "mohammad2026pablove": {
+  "file": "mohammad2026pablove.webp",
+  "caption": "PABLO-ve: seven components for decomposing LLM negotiation agents",
+  "kind": "schematic"
+ },
+ "mohammad2026rlnegotiation": {
+  "file": "mohammad2026rlnegotiation.webp",
+  "caption": "Tutorial: unifying RL and automated negotiation with NegMAS-RL",
+  "kind": "schematic"
+ },
+ "mohammad2024scmgame": {
+  "file": "mohammad2024scmgame.webp",
+  "caption": "Training, testing and deploying RL agents in the SCML environment",
+  "kind": "paper-figure"
+ },
+ "mohammad2024tentative": {
+  "file": "mohammad2024tentative.webp",
+  "caption": "Replicator dynamics: WAR under TAU outperforms other strategies",
+  "kind": "paper-figure"
+ },
+ "ninagawa2021baseline": {
+  "file": "ninagawa2021baseline.webp",
+  "caption": "Baseline strategies for the ANAC Automated Negotiation League",
+  "kind": "schematic"
+ },
+ "mohammad2019negmassituated": {
+  "file": "mohammad2019negmassituated.webp",
+  "caption": "Main components of a NegMAS world",
+  "kind": "paper-figure"
+ },
+ "mohammad2018naturalhri": {
+  "file": "mohammad2018naturalhri.webp",
+  "caption": "Correlations between evaluation dimensions in robot gaze-control study",
+  "kind": "paper-figure"
+ },
+ "heracleous2018featureselection": {
+  "file": "heracleous2018featureselection.webp",
+  "caption": "Three-stage training with deep feature extraction and selection",
+  "kind": "paper-figure"
+ },
+ "idsa2026dataspacesai": {
+  "file": "idsa2026dataspacesai.webp",
+  "caption": "Data spaces and AI supply each other; AI agents participate under delegated identity",
+  "kind": "schematic"
+ },
+ "mohammad2026joisupplychain": {
+  "file": "mohammad2026joisupplychain.webp",
+  "caption": "Buyer agent negotiating with suppliers and customers in supply chains",
+  "kind": "schematic"
+ }
+}

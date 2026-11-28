@@ -43,7 +43,27 @@ pre{
   {% endif %}
   {% if flabel != '' %}<span class="focus-tag focus-{{ fc }}">{{ flabel }}</span>{% endif %}
 {% endfor %}
-<div class="text-justify">{% if entry.type == 'patent' and entry.url %}{{ reference | remove: entry.url }}{% else %}{{reference}}{% endif %}</div>
+{% assign pfig = site.data.pubfigs[entry.key] %}
+{% assign pat = site.data.patents[entry.key] %}
+{% if pfig and entry.type != 'patent' %}
+<figure class="pubfig"><img src="{{ site.url }}{{ site.baseurl }}/images/pubs/{{ pfig.file }}" alt="{{ pfig.caption | escape }}" title="{{ pfig.caption | escape }}" loading="lazy" decoding="async"></figure>
+{% endif %}
+{% assign ref = reference %}
+{% if entry.type == 'patent' and entry.url %}{% assign ref = ref | remove: entry.url %}{% endif %}
+{% if pat and pat.short and entry.note %}
+  {% assign pshare = "" %}
+  {% if entry.note contains "(" %}{% assign pshare = entry.note | split: "(" | last | prepend: " (" %}{% endif %}
+  {% assign ref = ref | replace: entry.note, pshare %}
+{% endif %}
+<div class="text-justify">{{ ref }}</div>
+{% if pat %}
+<details class="patent-explain">
+  <summary>{% if pat.details and pat.details != '' %}Summary, diagram &amp; how it works{% else %}Summary &amp; diagram{% endif %}</summary>
+  {% if pat.short %}<p class="patent-short">{{ pat.short }}</p>{% endif %}
+  {% if pat.figure %}<figure class="patent-fig"><img src="{{ site.url }}{{ site.baseurl }}/images/patents/{{ pat.figure }}" alt="{{ pat.alt | escape }}" loading="lazy" decoding="async"></figure>{% endif %}
+  {% if pat.details and pat.details != '' %}<div class="patent-details">{{ pat.details }}</div>{% endif %}
+</details>
+{% endif %}
 
 {% if entry.type == 'patent' and entry.filings %}
 <div class="patent-meta">
@@ -74,7 +94,7 @@ pre{
 {% endif %}
 
 {% if entry.file %}
-<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank"><button class="btn btn-info btm-sm"><i class="fa fa-file-pdf-o"></i></button></a>
+<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank"><button class="btn btn-info btm-sm"><i class="fa fa-file-pdf-o"></i> {% if entry.filelabel %}{{ entry.filelabel }}{% else %}PDF{% endif %}</button></a>
 {% endif %}
 
 {% if entry.url and entry.type != 'patent' %}
