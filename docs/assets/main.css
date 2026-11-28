@@ -391,13 +391,16 @@ th {
   height: 62px; }
 
 .nav-brand {
-  font-family: var(--mono);
+  font-family: var(--serif);
   font-weight: 600;
-  font-size: .95rem;
+  font-size: 1.12rem;
+  letter-spacing: -.01em;
   color: var(--ink);
   display: flex;
   align-items: center;
-  gap: 10px; }
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0; }
 
 .nav-brand:hover {
   color: var(--ink);
@@ -411,7 +414,7 @@ th {
 
 .nav-links {
   display: flex;
-  gap: 24px;
+  gap: 20px;
   align-items: center; }
 
 .nav-links a {
@@ -447,7 +450,7 @@ th {
 .nav-toggle-cb, .nav-burger {
   display: none; }
 
-@media (max-width: 760px) {
+@media (max-width: 1000px) {
   .nav-burger {
     display: block;
     width: 26px;
@@ -628,12 +631,12 @@ th {
   padding: 0;
   margin: 22px 0 0;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 18px; }
 
 @media (max-width: 720px) {
   .repcards ol.bibliography {
-    grid-template-columns: 1fr; } }
+    grid-template-columns: minmax(0, 1fr); } }
 .repcards ol.bibliography > li {
   margin: 0; }
 
@@ -1152,7 +1155,8 @@ a.filing:hover {
   padding: 4px; }
 
 .pubref {
-  text-align: left; }
+  text-align: left;
+  overflow-wrap: anywhere; }
 
 .pubactions {
   display: flex;
@@ -1272,3 +1276,57 @@ ol.bibliography > li {
 
 ol.bibliography > li:last-child {
   margin-bottom: 0; }
+
+/* ---- Page-level polish ------------------------------------------------------ */
+#gridid > h2:first-child, #gridid > p:first-child + h2 {
+  margin-top: 1.2em; }
+
+.jumpbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 26px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line); }
+
+.jumpbar a {
+  font-size: .82rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  white-space: nowrap; }
+
+.jumpbar a:hover {
+  color: var(--teal-dp);
+  border-color: var(--line);
+  background: #fff;
+  text-decoration: none; }
+
+.section-anchor, .jumbotron[id] {
+  scroll-margin-top: 84px; }
+
+.jumbotron h3 + ol.bibliography {
+  margin-top: 14px; }
+
+.jumbotron ol.bibliography + h3 {
+  margin-top: 30px; }
+
+ol.bibliography {
+  padding-left: 1.6em; }
+
+ol.bibliography > li::marker {
+  color: var(--ink-2);
+  font-size: .85em; }
+
+@media (max-width: 600px) {
+  .jumbotron {
+    padding: 18px 16px; }
+
+  ol.bibliography {
+    padding-left: 1.2em; }
+
+  .repcards .pubentry {
+    padding: 14px; } }

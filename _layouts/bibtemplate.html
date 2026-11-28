@@ -23,7 +23,7 @@
   {% if pdata and pdata.public == 'published' %}{% assign pat = pdata %}{% endif %}
 {% endif %}
 {% assign ref = reference %}
-{% if entry.type == 'patent' and entry.url %}{% assign ref = ref | remove: entry.url %}{% endif %}
+{% if entry.url %}{% assign ref = ref | remove: entry.url | replace: '. </span>', '.</span>' %}{% endif %}
 {% if pat and pat.short and entry.note %}
   {% assign pshare = "" %}
   {% if entry.note contains "(" %}{% assign pshare = entry.note | split: "(" | last | prepend: " (" %}{% endif %}

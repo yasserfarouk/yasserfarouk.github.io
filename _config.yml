@@ -21,17 +21,16 @@ contact: >
 
 # Pages shown in navbar
 nav_pages:
-  - name: about
-  - name: patents
-  - name: publications
   - name: research
   - name: industry
-  - name: tutorials
+  - name: publications
+  - name: patents
   - name: talks
   - name: software
   - name: teaching
   - name: media
   - name: blog
+  - name: about
 include:
   - .htaccess
   - .nojekyll
