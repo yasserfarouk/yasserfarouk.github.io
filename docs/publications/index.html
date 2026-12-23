@@ -1844,6 +1844,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
+<div class="pubentry focus-negotiation">
+
+  <div class="pubbody">
+    <div class="pubref"><span id="mohammad2027vudo">Mohammad, Y. (2027). Between Utility and Outcome: An Observation Encoder for
+	         Negotiation Agents That Generalize. <i>Proceedings of the 26th International Conference on Autonomous
+	             Agents and Multiagent Systems (AAMAS 2027)</i>. Accepted, to appear.</span></div>
+    <div class="pubactions">
+      
+      
+      
+      
+      
+      <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
+      
+      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
+      
+      
+      
+        
+        
+        
+        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
+      
+        
+        
+        
+        
+      
+    </div>
+    
+    <div class="pubpanel" data-panel="abs" hidden=""><p>Developing autonomous negotiating agents that adapt to diverse scenarios and opponents remains a critical challenge for real-world applications. Most existing RL-based approaches fail to balance generalizability across scenarios with effective utilization of utility function structure: they either project offers onto the agent’s 1D utility space, discarding the structure of the outcome space, or encode raw outcomes, an approach that does not transfer to a new scenario or even to a changed utility function. We propose VUDO (Vector Utility-Dependent Outcome projection), an observation encoder that projects outcomes onto the multidimensional space defined by the value function components of the agent’s utility function, keeping what matters about outcome-space and utility structure while requiring no feature engineering and constraining neither the neural architecture nor the training algorithm. As a second contribution, we develop a general modular framework for representing negotiation problems, implemented using NegMAS and Gym and released as open source, unifying the representation and simplifying the comparison of existing RL-based negotiation approaches. Evaluating with Soft-Actor-Critic over ten seeds on four experiments of increasing difficulty, VUDO achieves the highest advantage among the learned methods in all three experiments that require generalization over utility functions, outcome spaces, reservation values and opponents — significantly ahead of both utility-based RL baselines in one of them and of one of the two in each of the others — while remaining statistically indistinguishable from the best method on the simpler single-scenario problem. Ablations study and variations analysis show that the proposed multi-dimensional projection is responsible for the aforementioned improvements.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2027vudo,
+  keywords = {conference},
+  focus = {negotiation,machinelearning},
+  author = {Mohammad, Yasser},
+  title = {Between Utility and Outcome: An Observation Encoder for
+  	         Negotiation Agents That Generalize},
+  booktitle = {Proceedings of the 26th International Conference on Autonomous
+  	             Agents and Multiagent Systems (AAMAS 2027)},
+  address = {Hanoi, Vietnam},
+  year = {2027},
+  note = {Accepted, to appear}
+}
+</pre></div>
+  </div>
+</div><!-- /.pubentry -->
+</li>
+<li>
+
+
+
+
+
+
+
+
+
 <div class="pubentry focus-timeseries has-fig">
 
   <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2026forecasting.webp" alt="Pipeline: multimodal time-series forecasting, procurement planning, automated negotiation" title="Pipeline: multimodal time-series forecasting, procurement planning, automated negotiation" loading="lazy" decoding="async" /></figure>
@@ -1968,18 +2025,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="pubentry focus-negotiation has-fig">
 
-  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2025adapting.webp" alt="Adapting AOP negotiation strategies to the TAU protocol" title="Adapting AOP negotiation strategies to the TAU protocol" loading="lazy" decoding="async" /></figure>
+  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/aydogan2025anac2024.webp" alt="ANAC 2024: hidden reservation values in ANL, concurrent negotiations in SCML" title="ANAC 2024: hidden reservation values in ANL, concurrent negotiations in SCML" loading="lazy" decoding="async" /></figure>
 
   <div class="pubbody">
-    <div class="pubref"><span id="mohammad2025adapting">Mohammad, Y. (2025). Adapting Bargaining Strategies to the TAU Protocol for Better
-	         Negotiation Outcomes. <i>ECAI 2025 — 28th European Conference on Artificial
-	             Intelligence</i>, <i>413</i>, 4977–4984.</span></div>
+    <div class="pubref"><span id="aydogan2025anac2024">Aydoğan, R., Baarslag, T., Florijn, T. C. P., Fujita, K., Jonker, C. M., &amp; Mohammad, Y. (2025). [COMP24] The Automated Negotiating Agents Competition (ANAC)
+	         2024 Challenges and Results. <i>Proceedings of the 24th International Conference on Autonomous
+	             Agents and Multiagent Systems (AAMAS 2025)</i>, 3000–3002.</span></div>
     <div class="pubactions">
       
       
+        <a class="pa pa-strong" href="https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p3000.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+        
       
       
-        <a class="pa" href="https://doi.org/10.3233/FAIA251410" target="_blank" rel="noopener">DOI</a>
+      
+        <a class="pa" href="https://doi.org/10.5555/3709347.3744072" target="_blank" rel="noopener">DOI</a>
       
       
       <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
@@ -1993,24 +2053,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
         <span class="focus-tag focus-negotiation">Automated Negotiation</span>
       
+        
+        
+        
+        <span class="focus-tag focus-multiagent">Multiagent Systems</span>
+      
     </div>
     
-    <div class="pubpanel" data-panel="abs" hidden=""><p>As artificial intelligence (AI) becomes increasingly common in industry and business operations, researchers are focusing on how to enable AI agents representing different stakeholders to cooperate effectively in competitive environments. Inspired by human negotiation, automated negotiation is being explored as a solution. Traditional approaches like the Stacked Alternating Offers Protocol (SAOP) for multilateral negotiations and the Alternating Offers Protocol (AOP) for bilateral negotiations mimic human bargaining. Recently, the Tentative Acceptance Unique Offers Protocol (TAU) was proposed as an alternative that leads to faster and better agreements when a simple strategy is used by the negotiators. This paper introduces a method for adapting any existing AOP strategy to TAU. Our results demonstrate that this approach leads to faster and more beneficial agreements for all parties involved, with higher overall optimality and fairness. This improvement is achieved with a minor increase in information revelation.</p></div>
-    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2025adapting,
+    <div class="pubpanel" data-panel="abs" hidden=""><p>This paper introduces the main research challenges and results of the 15th International Automated Negotiating Agents Competition (ANAC 2024). The main challenges addressed are learning the reservation value in bilateral negotiation and designing a factory agent employing concurrent negotiation in supply chain management. Additionally, it outlines the future research directions for the competition.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{aydogan2025anac2024,
   keywords = {conference},
-  focus = {negotiation},
-  author = {Mohammad, Yasser},
-  title = {Adapting Bargaining Strategies to the {TAU} Protocol for Better
-  	         Negotiation Outcomes},
-  booktitle = {ECAI 2025 --- 28th European Conference on Artificial
-  	             Intelligence},
-  series = {Frontiers in Artificial Intelligence and Applications},
-  volume = {413},
-  pages = {4977--4984},
-  publisher = {IOS Press},
-  address = {Bologna, Italy},
+  focus = {negotiation,multiagent},
+  author = {Aydo{\u{g}}an, Reyhan and Baarslag, Tim and Florijn, Tamara C. P. and Fujita, Katsuhide and Jonker, Catholijn M. and Mohammad, Yasser},
+  title = {{[COMP24]} The Automated Negotiating Agents Competition {(ANAC)}
+  	         2024 Challenges and Results},
+  booktitle = {Proceedings of the 24th International Conference on Autonomous
+  	             Agents and Multiagent Systems (AAMAS 2025)},
+  pages = {3000--3002},
+  publisher = {IFAAMAS/ACM},
+  address = {Detroit, MI, USA},
   year = {2025},
-  doi = {10.3233/FAIA251410}
+  doi = {10.5555/3709347.3744072},
+  url = {https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p3000.pdf}
 }
 </pre></div>
   </div>
@@ -2070,6 +2134,66 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   year = {2025},
   doi = {10.3233/FAIA251427},
   note = {Demo track}
+}
+</pre></div>
+  </div>
+</div><!-- /.pubentry -->
+</li>
+<li>
+
+
+
+
+
+
+
+
+
+<div class="pubentry focus-negotiation has-fig">
+
+  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2025adapting.webp" alt="Adapting AOP negotiation strategies to the TAU protocol" title="Adapting AOP negotiation strategies to the TAU protocol" loading="lazy" decoding="async" /></figure>
+
+  <div class="pubbody">
+    <div class="pubref"><span id="mohammad2025adapting">Mohammad, Y. (2025). Adapting Bargaining Strategies to the TAU Protocol for Better
+	         Negotiation Outcomes. <i>ECAI 2025 — 28th European Conference on Artificial
+	             Intelligence</i>, <i>413</i>, 4977–4984.</span></div>
+    <div class="pubactions">
+      
+      
+      
+      
+        <a class="pa" href="https://doi.org/10.3233/FAIA251410" target="_blank" rel="noopener">DOI</a>
+      
+      
+      <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
+      
+      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
+      
+      
+      
+        
+        
+        
+        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
+      
+    </div>
+    
+    <div class="pubpanel" data-panel="abs" hidden=""><p>As artificial intelligence (AI) becomes increasingly common in industry and business operations, researchers are focusing on how to enable AI agents representing different stakeholders to cooperate effectively in competitive environments. Inspired by human negotiation, automated negotiation is being explored as a solution. Traditional approaches like the Stacked Alternating Offers Protocol (SAOP) for multilateral negotiations and the Alternating Offers Protocol (AOP) for bilateral negotiations mimic human bargaining. Recently, the Tentative Acceptance Unique Offers Protocol (TAU) was proposed as an alternative that leads to faster and better agreements when a simple strategy is used by the negotiators. This paper introduces a method for adapting any existing AOP strategy to TAU. Our results demonstrate that this approach leads to faster and more beneficial agreements for all parties involved, with higher overall optimality and fairness. This improvement is achieved with a minor increase in information revelation.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2025adapting,
+  keywords = {conference},
+  focus = {negotiation},
+  author = {Mohammad, Yasser},
+  title = {Adapting Bargaining Strategies to the {TAU} Protocol for Better
+  	         Negotiation Outcomes},
+  booktitle = {ECAI 2025 --- 28th European Conference on Artificial
+  	             Intelligence},
+  series = {Frontiers in Artificial Intelligence and Applications},
+  volume = {413},
+  pages = {4977--4984},
+  publisher = {IOS Press},
+  address = {Bologna, Italy},
+  year = {2025},
+  doi = {10.3233/FAIA251410}
 }
 </pre></div>
   </div>
@@ -2153,73 +2277,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="pubentry focus-negotiation has-fig">
 
-  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/aydogan2025anac2024.webp" alt="ANAC 2024: hidden reservation values in ANL, concurrent negotiations in SCML" title="ANAC 2024: hidden reservation values in ANL, concurrent negotiations in SCML" loading="lazy" decoding="async" /></figure>
-
-  <div class="pubbody">
-    <div class="pubref"><span id="aydogan2025anac2024">Aydoğan, R., Baarslag, T., Florijn, T. C. P., Fujita, K., Jonker, C. M., &amp; Mohammad, Y. (2025). [COMP24] The Automated Negotiating Agents Competition (ANAC)
-	         2024 Challenges and Results. <i>Proceedings of the 24th International Conference on Autonomous
-	             Agents and Multiagent Systems (AAMAS 2025)</i>, 3000–3002.</span></div>
-    <div class="pubactions">
-      
-      
-        <a class="pa pa-strong" href="https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p3000.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
-        
-      
-      
-      
-        <a class="pa" href="https://doi.org/10.5555/3709347.3744072" target="_blank" rel="noopener">DOI</a>
-      
-      
-      <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
-      
-      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
-      
-      
-      
-        
-        
-        
-        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
-      
-        
-        
-        
-        <span class="focus-tag focus-multiagent">Multiagent Systems</span>
-      
-    </div>
-    
-    <div class="pubpanel" data-panel="abs" hidden=""><p>This paper introduces the main research challenges and results of the 15th International Automated Negotiating Agents Competition (ANAC 2024). The main challenges addressed are learning the reservation value in bilateral negotiation and designing a factory agent employing concurrent negotiation in supply chain management. Additionally, it outlines the future research directions for the competition.</p></div>
-    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{aydogan2025anac2024,
-  keywords = {conference},
-  focus = {negotiation,multiagent},
-  author = {Aydo{\u{g}}an, Reyhan and Baarslag, Tim and Florijn, Tamara C. P. and Fujita, Katsuhide and Jonker, Catholijn M. and Mohammad, Yasser},
-  title = {{[COMP24]} The Automated Negotiating Agents Competition {(ANAC)}
-  	         2024 Challenges and Results},
-  booktitle = {Proceedings of the 24th International Conference on Autonomous
-  	             Agents and Multiagent Systems (AAMAS 2025)},
-  pages = {3000--3002},
-  publisher = {IFAAMAS/ACM},
-  address = {Detroit, MI, USA},
-  year = {2025},
-  doi = {10.5555/3709347.3744072},
-  url = {https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p3000.pdf}
-}
-</pre></div>
-  </div>
-</div><!-- /.pubentry -->
-</li>
-<li>
-
-
-
-
-
-
-
-
-
-<div class="pubentry focus-negotiation has-fig">
-
   <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2024generalist.webp" alt="SCML-Std supply chain world with products and concurrent negotiations" title="SCML-Std supply chain world with products and concurrent negotiations" loading="lazy" decoding="async" /></figure>
 
   <div class="pubbody">
@@ -2285,6 +2342,64 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="pubentry focus-negotiation has-fig">
 
+  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2023evaluating.webp" alt="Game tree induced by a bilateral negotiation scenario" title="Game tree induced by a bilateral negotiation scenario" loading="lazy" decoding="async" /></figure>
+
+  <div class="pubbody">
+    <div class="pubref"><span id="mohammad2023evaluating">Mohammad, Y. (2023). Evaluating Automated Negotiations. <i>IEEE International Conference on Agents (ICA 2023)</i>, 77–82. Best Paper Award.</span></div>
+    <div class="pubactions">
+      
+      
+      
+      
+        <a class="pa" href="https://doi.org/10.1109/ICA58824.2023.00022" target="_blank" rel="noopener">DOI</a>
+      
+      
+      <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
+      
+      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
+      
+        <span class="pa pa-award"><i class="fa fa-trophy" aria-hidden="true"></i> IEEE ICA 2023 Best Paper</span>
+      
+      
+      
+        
+        
+        
+        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
+      
+    </div>
+    
+    <div class="pubpanel" data-panel="abs" hidden=""><p>Automated Negotiation (AN) is a process for reaching agreement between agents representing self-interested parties. Several negotiation protocols and strategies have been proposed over the years. In this paper, we argue that evaluating a negotiation session is not straightforward and depends on several contextual factors. The paper proposes a multifaceted evaluation criteria for negotiation sessions that can be adjusted to the evaluation context. The proposed evaluation criteria are then applied to several negotiation scenarios with state-of-the-art negotiation algorithms.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2023evaluating,
+  award = {IEEE ICA 2023 Best Paper},
+  keywords = {conference},
+  focus = {negotiation},
+  author = {Mohammad, Yasser},
+  title = {Evaluating Automated Negotiations},
+  booktitle = {IEEE International Conference on Agents (ICA 2023)},
+  pages = {77--82},
+  publisher = {IEEE},
+  address = {Kyoto, Japan},
+  year = {2023},
+  doi = {10.1109/ICA58824.2023.00022},
+  note = {Best Paper Award}
+}
+</pre></div>
+  </div>
+</div><!-- /.pubentry -->
+</li>
+<li>
+
+
+
+
+
+
+
+
+
+<div class="pubentry focus-negotiation has-fig">
+
   <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2023generalizedbargaining.webp" alt="Timing diagram of a bilateral generalized bargaining protocol" title="Timing diagram of a bilateral generalized bargaining protocol" loading="lazy" decoding="async" /></figure>
 
   <div class="pubbody">
@@ -2331,64 +2446,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   address = {Brisbane, Australia},
   year = {2023},
   doi = {10.1007/978-981-99-8391-9_21}
-}
-</pre></div>
-  </div>
-</div><!-- /.pubentry -->
-</li>
-<li>
-
-
-
-
-
-
-
-
-
-<div class="pubentry focus-negotiation has-fig">
-
-  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2023evaluating.webp" alt="Game tree induced by a bilateral negotiation scenario" title="Game tree induced by a bilateral negotiation scenario" loading="lazy" decoding="async" /></figure>
-
-  <div class="pubbody">
-    <div class="pubref"><span id="mohammad2023evaluating">Mohammad, Y. (2023). Evaluating Automated Negotiations. <i>IEEE International Conference on Agents (ICA 2023)</i>, 77–82. Best Paper Award.</span></div>
-    <div class="pubactions">
-      
-      
-      
-      
-        <a class="pa" href="https://doi.org/10.1109/ICA58824.2023.00022" target="_blank" rel="noopener">DOI</a>
-      
-      
-      <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
-      
-      <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
-      
-        <span class="pa pa-award"><i class="fa fa-trophy" aria-hidden="true"></i> IEEE ICA 2023 Best Paper</span>
-      
-      
-      
-        
-        
-        
-        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
-      
-    </div>
-    
-    <div class="pubpanel" data-panel="abs" hidden=""><p>Automated Negotiation (AN) is a process for reaching agreement between agents representing self-interested parties. Several negotiation protocols and strategies have been proposed over the years. In this paper, we argue that evaluating a negotiation session is not straightforward and depends on several contextual factors. The paper proposes a multifaceted evaluation criteria for negotiation sessions that can be adjusted to the evaluation context. The proposed evaluation criteria are then applied to several negotiation scenarios with state-of-the-art negotiation algorithms.</p></div>
-    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2023evaluating,
-  award = {IEEE ICA 2023 Best Paper},
-  keywords = {conference},
-  focus = {negotiation},
-  author = {Mohammad, Yasser},
-  title = {Evaluating Automated Negotiations},
-  booktitle = {IEEE International Conference on Agents (ICA 2023)},
-  pages = {77--82},
-  publisher = {IEEE},
-  address = {Kyoto, Japan},
-  year = {2023},
-  doi = {10.1109/ICA58824.2023.00022},
-  note = {Best Paper Award}
 }
 </pre></div>
   </div>
@@ -2838,54 +2895,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
-<div class="pubentry focus-negotiation has-fig">
+<div class="pubentry focus-multiagent has-fig">
 
-  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2020negmas.webp" alt="Main entities in NegMAS and their relationships" title="Main entities in NegMAS and their relationships" loading="lazy" decoding="async" /></figure>
+  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2020optimaldeterministic.webp" alt="Types of acceptance models studied in this work" title="Types of acceptance models studied in this work" loading="lazy" decoding="async" /></figure>
 
   <div class="pubbody">
-    <div class="pubref"><span id="mohammad2020negmas">Mohammad, Y., Nakadai, S., &amp; Greenwald, A. (2020). NegMAS: A Platform for Automated Negotiations. <i>PRIMA 2020: Principles and Practice of Multi-Agent Systems —
-	             23rd International Conference</i>, <i>12568</i>, 343–351.</span></div>
+    <div class="pubref"><span id="mohammad2020optimaldeterministic">Mohammad, Y. (2020). Optimal Deterministic Time-Based Policy in Automated Negotiation. <i>PRIMA 2020: Principles and Practice of Multi-Agent Systems —
+	             23rd International Conference</i>, <i>12568</i>, 68–83. Best Paper Award runner-up.</span></div>
     <div class="pubactions">
       
       
       
       
-        <a class="pa" href="https://doi.org/10.1007/978-3-030-69322-0_23" target="_blank" rel="noopener">DOI</a>
+        <a class="pa" href="https://doi.org/10.1007/978-3-030-69322-0_5" target="_blank" rel="noopener">DOI</a>
       
       
       <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
       
       <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
       
+        <span class="pa pa-award"><i class="fa fa-trophy" aria-hidden="true"></i> PRIMA 2020 Best Paper Runner-up</span>
       
       
-        
-        
-        
-        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
       
         
         
         
         <span class="focus-tag focus-multiagent">Multiagent Systems</span>
       
+        
+        
+        
+        <span class="focus-tag focus-negotiation">Automated Negotiation</span>
+      
     </div>
     
-    <div class="pubpanel" data-panel="abs" hidden=""><p>Alongside the widespread adoption of AI technology thoughout the business world, automated negotiation is similarly gaining more interest within the multiagent system (MAS) research community. This interest has prompted the development of research-oriented automated negotiation platforms like GENIUS. This paper introduces NegMAS, Negotiations Managed by Agent Simulations / Negotiation MultiAgent System, which was developed to facilitate research and development of agents that negotiate in dynamic situations characterized by interrelated utility functions with all negotiation related decisions managed by agents.</p></div>
-    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2020negmas,
+    <div class="pubpanel" data-panel="abs" hidden=""><p>Automated negotiation is gaining more attention as a possible mechanism for organizing self-interested intelligent agents in a distributed environment. The problem of designing effective negotiation strategies in such environments was studied extensively by researchers from economics, computer science, multiagent systems, and AI. This paper focuses on the problem of finding effective deterministic time-based offering strategies given an opponent acceptance model. This problem was studied earlier and optimal solutions are known for the simplest case of a static stationary acceptance model. This paper proposes an efficient approach for calculating the effect of different manipulations of the offering policy on expected utility and uses that to provide a faster implementation of the optimal algorithm for static stationary acceptance models and provide an approximate extension to more realistic acceptance models.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2020optimaldeterministic,
+  award = {PRIMA 2020 Best Paper Runner-up},
   keywords = {conference},
-  focus = {negotiation,multiagent},
-  author = {Mohammad, Yasser and Nakadai, Shinji and Greenwald, Amy},
-  title = {{NegMAS}: A Platform for Automated Negotiations},
+  focus = {multiagent,negotiation},
+  author = {Mohammad, Yasser},
+  title = {Optimal Deterministic Time-Based Policy in Automated Negotiation},
   booktitle = {PRIMA 2020: Principles and Practice of Multi-Agent Systems ---
   	             23rd International Conference},
   series = {Lecture Notes in Computer Science},
   volume = {12568},
-  pages = {343--351},
+  pages = {68--83},
   publisher = {Springer},
   address = {Nagoya, Japan},
   year = {2020},
-  doi = {10.1007/978-3-030-69322-0_23}
+  doi = {10.1007/978-3-030-69322-0_5},
+  note = {Best Paper Award runner-up}
 }
 </pre></div>
   </div>
@@ -3086,58 +3147,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
-<div class="pubentry focus-multiagent has-fig">
+<div class="pubentry focus-negotiation has-fig">
 
-  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2020optimaldeterministic.webp" alt="Types of acceptance models studied in this work" title="Types of acceptance models studied in this work" loading="lazy" decoding="async" /></figure>
+  <figure class="pubfig"><img src="https://yasserfarouk.github.io/images/pubs/mohammad2020negmas.webp" alt="Main entities in NegMAS and their relationships" title="Main entities in NegMAS and their relationships" loading="lazy" decoding="async" /></figure>
 
   <div class="pubbody">
-    <div class="pubref"><span id="mohammad2020optimaldeterministic">Mohammad, Y. (2020). Optimal Deterministic Time-Based Policy in Automated Negotiation. <i>PRIMA 2020: Principles and Practice of Multi-Agent Systems —
-	             23rd International Conference</i>, <i>12568</i>, 68–83. Best Paper Award runner-up.</span></div>
+    <div class="pubref"><span id="mohammad2020negmas">Mohammad, Y., Nakadai, S., &amp; Greenwald, A. (2020). NegMAS: A Platform for Automated Negotiations. <i>PRIMA 2020: Principles and Practice of Multi-Agent Systems —
+	             23rd International Conference</i>, <i>12568</i>, 343–351.</span></div>
     <div class="pubactions">
       
       
       
       
-        <a class="pa" href="https://doi.org/10.1007/978-3-030-69322-0_5" target="_blank" rel="noopener">DOI</a>
+        <a class="pa" href="https://doi.org/10.1007/978-3-030-69322-0_23" target="_blank" rel="noopener">DOI</a>
       
       
       <button type="button" class="pa" data-panel-toggle="abs" aria-expanded="false">Abstract</button>
       
       <button type="button" class="pa pa-quiet" data-panel-toggle="bib" aria-expanded="false">BibTeX</button>
       
-        <span class="pa pa-award"><i class="fa fa-trophy" aria-hidden="true"></i> PRIMA 2020 Best Paper Runner-up</span>
       
-      
-      
-        
-        
-        
-        <span class="focus-tag focus-multiagent">Multiagent Systems</span>
       
         
         
         
         <span class="focus-tag focus-negotiation">Automated Negotiation</span>
       
+        
+        
+        
+        <span class="focus-tag focus-multiagent">Multiagent Systems</span>
+      
     </div>
     
-    <div class="pubpanel" data-panel="abs" hidden=""><p>Automated negotiation is gaining more attention as a possible mechanism for organizing self-interested intelligent agents in a distributed environment. The problem of designing effective negotiation strategies in such environments was studied extensively by researchers from economics, computer science, multiagent systems, and AI. This paper focuses on the problem of finding effective deterministic time-based offering strategies given an opponent acceptance model. This problem was studied earlier and optimal solutions are known for the simplest case of a static stationary acceptance model. This paper proposes an efficient approach for calculating the effect of different manipulations of the offering policy on expected utility and uses that to provide a faster implementation of the optimal algorithm for static stationary acceptance models and provide an approximate extension to more realistic acceptance models.</p></div>
-    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2020optimaldeterministic,
-  award = {PRIMA 2020 Best Paper Runner-up},
+    <div class="pubpanel" data-panel="abs" hidden=""><p>Alongside the widespread adoption of AI technology thoughout the business world, automated negotiation is similarly gaining more interest within the multiagent system (MAS) research community. This interest has prompted the development of research-oriented automated negotiation platforms like GENIUS. This paper introduces NegMAS, Negotiations Managed by Agent Simulations / Negotiation MultiAgent System, which was developed to facilitate research and development of agents that negotiate in dynamic situations characterized by interrelated utility functions with all negotiation related decisions managed by agents.</p></div>
+    <div class="pubpanel pubpanel-bib" data-panel="bib" hidden=""><pre>@inproceedings{mohammad2020negmas,
   keywords = {conference},
-  focus = {multiagent,negotiation},
-  author = {Mohammad, Yasser},
-  title = {Optimal Deterministic Time-Based Policy in Automated Negotiation},
+  focus = {negotiation,multiagent},
+  author = {Mohammad, Yasser and Nakadai, Shinji and Greenwald, Amy},
+  title = {{NegMAS}: A Platform for Automated Negotiations},
   booktitle = {PRIMA 2020: Principles and Practice of Multi-Agent Systems ---
   	             23rd International Conference},
   series = {Lecture Notes in Computer Science},
   volume = {12568},
-  pages = {68--83},
+  pages = {343--351},
   publisher = {Springer},
   address = {Nagoya, Japan},
   year = {2020},
-  doi = {10.1007/978-3-030-69322-0_5},
-  note = {Best Paper Award runner-up}
+  doi = {10.1007/978-3-030-69322-0_23}
 }
 </pre></div>
   </div>

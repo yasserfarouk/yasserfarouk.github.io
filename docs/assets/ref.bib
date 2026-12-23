@@ -655,6 +655,49 @@
 % Conference Papers
 % ------------------------------------------------------------
 
+@inproceedings{mohammad2027vudo,
+	abstract = {Developing autonomous negotiating agents that adapt to diverse
+	            scenarios and opponents remains a critical challenge for
+	            real-world applications. Most existing RL-based approaches fail to
+	            balance generalizability across scenarios with effective
+	            utilization of utility function structure: they either project
+	            offers onto the agent's 1D utility space, discarding the structure
+	            of the outcome space, or encode raw outcomes, an approach that
+	            does not transfer to a new scenario or even to a changed utility
+	            function. We propose VUDO (Vector Utility-Dependent Outcome
+	            projection), an observation encoder that projects outcomes onto
+	            the multidimensional space defined by the value function
+	            components of the agent's utility function, keeping what matters
+	            about outcome-space and utility structure while requiring no
+	            feature engineering and constraining neither the neural
+	            architecture nor the training algorithm. As a second contribution,
+	            we develop a general modular framework for representing
+	            negotiation problems, implemented using NegMAS and Gym and
+	            released as open source, unifying the representation and
+	            simplifying the comparison of existing RL-based negotiation
+	            approaches. Evaluating with Soft-Actor-Critic over ten seeds on
+	            four experiments of increasing difficulty, VUDO achieves the
+	            highest advantage among the learned methods in all three
+	            experiments that require generalization over utility functions,
+	            outcome spaces, reservation values and opponents --- significantly
+	            ahead of both utility-based RL baselines in one of them and of one
+	            of the two in each of the others --- while remaining statistically
+	            indistinguishable from the best method on the simpler
+	            single-scenario problem. Ablations study and variations analysis
+	            show that the proposed multi-dimensional projection is responsible
+	            for the aforementioned improvements.},
+	keywords = {conference},
+	focus = {negotiation,machinelearning},
+	author = {Yasser Mohammad},
+	title = {Between Utility and Outcome: An Observation Encoder for
+	         Negotiation Agents That Generalize},
+	booktitle = {Proceedings of the 26th International Conference on Autonomous
+	             Agents and Multiagent Systems (AAMAS 2027)},
+	address = {Hanoi, Vietnam},
+	year = {2027},
+	note = {Accepted, to appear},
+}
+
 @inproceedings{mohammad2026forecasting,
 	abstract = {Procurement is a key function in supply chain management that
 	            involves acquiring goods and services to meet organizational
